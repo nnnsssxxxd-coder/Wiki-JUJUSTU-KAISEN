@@ -78,7 +78,7 @@
     if (page === "cronologia") {
       const rows = (data.cronologia || []).map((x,i) => ({x,i})).filter(o => spoilerAllowed(o.x[0]));
       content.innerHTML = pageHead("cronologia","Linea temporale sintetica degli archi e delle epoche. Le voci manga-only restano nascoste nella modalità Solo anime.") +
-        '<div class="article"><h2>Come leggere la cronologia</h2><p>Le date assolute non sono sempre specificate nell’opera. La sequenza qui sotto privilegia l'ordine narrativo e segnala le epoche senza inventare anni o date.</p></div>' +
+        '<div class="article"><h2>Come leggere la cronologia</h2><p>Le date assolute non sono sempre specificate nell’opera. La sequenza qui sotto privilegia l’ordine narrativo e segnala le epoche senza inventare anni o date.</p></div>' +
         '<div class="grid">' + rows.map(o => card(o.x,"cronologia",o.i)).join("") + '</div>';
     } else {
       oldRender();
