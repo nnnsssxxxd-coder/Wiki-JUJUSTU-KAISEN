@@ -78,7 +78,7 @@
   weapons.push(...extraWeapons);
   data.cronologia = chronology;
   titles.cronologia = "Cronologia";
-  for (const row of [...extraTechniques,...extraCurses,...chronology]) {
+  for (const row of [...extraCharacters,...extraTechniques,...extraDomains,...extraCurses,...chronology]) {
     const tag = row[row.length-1];
     if (typeof spoilerMeta !== "undefined") spoilerMeta.set(row[0],tag);
   }
