@@ -239,7 +239,7 @@ function spoilerAllowed(name){
  const tag=spoilerMeta.get(name);
  if(!tag)return true;
  if(spoilerMode==="all")return true;
- if(spoilerMode==="manga")return tag!=="Spoiler manga";
+ if(spoilerMode==="manga")return true;
  return tag==="Anime" || tag==="Anime e manga" || tag==="Spoiler anime";
 }
 const previousRenderList=renderList;
