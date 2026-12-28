@@ -1,31 +1,42 @@
-# Jujutsu Kaisen — Archivio Occulto
+# Jujutsu Kaisen — The Cursed Era Wiki
 
-Wiki fan-made in italiano dedicata all'universo di **Jujutsu Kaisen**. È un'enciclopedia consultabile, non un videogioco.
+Enciclopedia fan-made in italiano dedicata all'universo di **Jujutsu Kaisen**.  
+**Questo progetto è una Wiki, non un videogioco:** non contiene gameplay, combattimenti controllabili, account di gioco, missioni o inventario.
 
-## Contenuti
-- Personaggi: profili, ruoli, affiliazioni e capacità.
-- Tecniche maledette: funzionamento, applicazioni e condizioni note.
-- Espansioni del dominio: utilizzatori, strutture ed effetti.
-- Energia e jujutsu: glossario dei concetti fondamentali.
+## Sezioni
+- Personaggi: studenti, docenti, stregoni, reincarnati e spiriti.
+- Tecniche maledette: utilizzatori, funzionamento, applicazioni e limiti.
+- Espansioni del dominio: utilizzatori, struttura ed effetti noti.
+- Energia maledetta e jujutsu: glossario dei principi e delle tecniche avanzate.
 - Maledizioni e spiriti.
 - Clan e lignaggi.
 - Armi e strumenti maledetti.
 - Gradi e gerarchie.
-- Ricerca e navigazione responsive.
+- Ricerca trasversale nell'archivio.
+- Preferenza spoiler: Solo anime, Anime e manga, Tutti gli spoiler.
 
 ## Avvio locale
-Apri `index.html` in un browser. Non sono richiesti framework, build o dipendenze esterne.
+Apri `index.html` in un browser moderno. Non sono richiesti framework, build o dipendenze esterne.
 
 ## Pubblicazione con GitHub Pages
-Nel repository apri **Settings → Pages**, seleziona **Deploy from a branch**, scegli `main` e la cartella `/ (root)`, quindi salva. Dopo la pubblicazione il sito sarà disponibile all'indirizzo GitHub Pages mostrato da GitHub.
+1. Apri **Settings → Pages** nel repository.
+2. In **Build and deployment**, seleziona **Deploy from a branch**.
+3. Scegli il branch `main` e la cartella `/ (root)`.
+4. Salva. GitHub mostrerà l'URL pubblico dopo la pubblicazione.
 
-## Fonti e diritti
-Le schede sono riassunti originali e non riproducono testi dell'opera. Per la verifica editoriale si consultano:
-- [Sito ufficiale anime — Personaggi](https://jujutsukaisen.jp/en/character/)
+## Fonti e accuratezza
+Le schede sono riassunti originali e non riproducono dialoghi o pagine dell'opera. Le informazioni non chiarite vengono indicate con cautela; non si inventano genealogie o effetti garantiti dei domini.
+
+Fonti di riferimento:
+- [Sito ufficiale dell'anime — Personaggi](https://jujutsukaisen.jp/en/character/)
 - [VIZ — The Official Character Guide](https://www.viz.com/manga-books/book/jujutsu-kaisen-the-official-character-guide/product/7824)
 - [VIZ — Jujutsu Kaisen](https://www.viz.com/jujutsu-kaisen)
 
-Non vengono incorporate immagini ufficiali senza autorizzazione. Le immagini trovate tramite motori di ricerca non sono automaticamente libere da copyright. Le illustrazioni originali o le immagini con licenza compatibile potranno essere aggiunte in seguito.
+## Immagini e diritti
+Le immagini trovate tramite motori di ricerca non sono automaticamente libere da copyright. Non vengono incorporate tavole, fotogrammi o illustrazioni ufficiali senza autorizzazione. L'identità visiva attuale utilizza elementi grafici originali CSS; immagini di personaggi potranno essere aggiunte solo se autorizzate o con licenza compatibile.
 
-## Stato
-Prima versione strutturale. Le schede costituiscono una base iniziale e richiedono progressiva revisione, ampliamento e controllo degli spoiler. Non presentare questa versione come enciclopedia completa di ogni personaggio o tecnica.
+## Stato del progetto
+La Wiki è in sviluppo progressivo. La revisione attuale amplia l'archivio e aggiunge il controllo degli spoiler. Il numero di voci presenti non rappresenta ancora la totalità di personaggi, tecniche, domini e strumenti canonici. Le voci devono essere revisionate e ampliate prima di definirsi complete.
+
+## Disclaimer
+Progetto fan-made non ufficiale, senza affiliazione con Gege Akutami, Shueisha, MAPPA o altri titolari dei diritti. Jujutsu Kaisen e i relativi personaggi e marchi appartengono ai rispettivi proprietari.
