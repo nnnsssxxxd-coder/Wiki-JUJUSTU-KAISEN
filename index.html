@@ -11,6 +11,24 @@ button,input{font:inherit}a{color:inherit}.shell{min-height:100vh}.topbar{height
 @media(max-width:950px){.layout{grid-template-columns:210px minmax(0,1fr)}.sidebar{padding:22px 10px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topmeta{display:none}}
 @media(max-width:680px){.topbar{height:auto;min-height:64px;padding:10px 14px;gap:10px;flex-wrap:wrap}.brand{min-width:0;flex:1}.brand small{font-size:9px}.search{order:3;flex-basis:100%;max-width:none}.layout{display:block}.sidebar{display:none;position:fixed;z-index:30;top:112px;bottom:0;left:0;width:min(82vw,300px);overflow:auto;background:#0d0c14;border-right:1px solid var(--line);box-shadow:20px 0 50px #0009}.sidebar.show{display:block}.mobilemenu{display:inline-grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);background:#171520;color:white;border-radius:10px}.main{padding:20px 14px 60px}.hero{min-height:300px;padding:27px 22px}.hero:before{right:-170px;top:10px}.hero:after{right:-110px;top:60px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}.detailgrid{grid-template-columns:1fr}}
 </style>
+
+<style id="cursed-era-polish">
+@keyframes cursedPulse{0%,100%{box-shadow:0 0 12px #8e5cff25,0 0 28px #d52b4b12;filter:saturate(1)}50%{box-shadow:0 0 24px #8e5cff55,0 0 44px #d52b4b28;filter:saturate(1.25)}}
+@keyframes sigilDrift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(3deg)}}
+@keyframes emberGlow{0%,100%{opacity:.35}50%{opacity:.9}}
+.hero{isolation:isolate}
+.hero:before{animation:sigilDrift 10s ease-in-out infinite}
+.hero:after{animation:cursedPulse 5s ease-in-out infinite}
+.sigil{animation:cursedPulse 4s ease-in-out infinite}
+.btn,.navbtn,.filter{transition:transform .18s ease,background .22s ease,border-color .22s ease,box-shadow .22s ease}
+.btn.square:before{content:"";position:absolute;inset:-2px;border-radius:14px;background:conic-gradient(from 0deg,transparent,#a56cff,#ed476b,transparent);opacity:.28;filter:blur(7px);animation:emberGlow 2.8s ease-in-out infinite;pointer-events:none}
+.card{background-image:radial-gradient(ellipse at 100% 0%,#8e5cff0b,transparent 58%),linear-gradient(145deg,#171620,#101018)}
+.avatar{box-shadow:inset 0 0 18px #e65d8b22,0 0 16px #8e5cff15}
+.navbtn:focus-visible,.btn:focus-visible,.openlink:focus-visible,.filter:focus-visible{outline:2px solid #b99aff;outline-offset:3px}
+.wiki-footer{max-width:1600px;margin:0 auto;padding:24px clamp(18px,4vw,58px) 36px;border-top:1px solid #ffffff12;color:#8f899b;font-size:11px;line-height:1.7}
+.wiki-footer strong{color:#c8b7e7;letter-spacing:.12em}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
 </head>
 <body><div class="shell">
 <header class="topbar"><button class="mobilemenu" id="menuToggle" aria-label="Apri menu">☰</button><a class="brand" href="#" data-page="home"><span class="sigil">呪</span><span><strong>JUJUTSU KAISEN</strong><small>ARCHIVIO OCCULTO · WIKI ITALIANA</small></span></a><div class="search"><input id="searchInput" type="search" placeholder="Cerca personaggi, tecniche, domini…" autocomplete="off" aria-label="Cerca nell'archivio"></div><div class="topmeta">ARCHIVIO ENCICLOPEDICO</div></header>
@@ -28,7 +46,7 @@ button,input{font:inherit}a{color:inherit}.shell{min-height:100vh}.topbar{height
 <div class="navlabel">GUIDA</div>
 <button class="navbtn" data-page="concetti"><span class="ico">✥</span>Concetti fondamentali</button>
 <button class="navbtn" data-page="fonti"><span class="ico">▤</span>Fonti e criteri</button>
-</aside><main class="main" id="content"></main></div></div>
+</aside><main class="main" id="content"></main></div></div><footer class="wiki-footer"><strong>THE CURSED ERA · WIKI ITALIANA</strong><br>Enciclopedia fan-made non ufficiale. Personaggi, nomi e marchi appartengono ai rispettivi titolari. Le schede sono riassunti originali e possono essere progressivamente aggiornate e corrette.</footer>
 <script>
 const people=[
 ["Yuji Itadori","Protagonista","Studente del primo anno al liceo tecnico di Tokyo. Possiede capacità fisiche eccezionali e diventa il ricettacolo di Ryomen Sukuna dopo aver ingerito un dito maledetto.","La sua storia ruota attorno al valore della vita, alla responsabilità e al desiderio di dare agli altri una morte dignitosa.","Ricettacolo di Sukuna","Combattimento ravvicinato; manipolazione dell'energia maledetta; tecniche sviluppate nel corso della storia."],
