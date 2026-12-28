@@ -129,6 +129,40 @@
     oldDetail(k,i);
   };
 
+
+  // Filtri tematici per il catalogo tecniche: raggruppamenti di consultazione,
+  // non nuove classificazioni canoniche dell'opera.
+  let techniqueGroup = "Tutte";
+  const techniqueGroups = ["Tutte","Innate ed ereditarie","Manipolazione e controllo","Evocazione e shikigami","Barriere e anti-dominio","Supporto e applicazioni avanzate"];
+  function inTechniqueGroup(item, group) {
+    if (group === "Tutte") return true;
+    const t = item.join(" ").toLowerCase();
+    if (group === "Innate ed ereditarie") return /innat|ereditar|clan gojo|clan zen|clan kamo|famiglia inumaki/.test(t);
+    if (group === "Manipolazione e controllo") return /manipolaz|controll|sangue|corvi|marionett|costruzione|massa stellare|cielo|ghiaccio|gravità/.test(t);
+    if (group === "Evocazione e shikigami") return /shikigami|evocaz|dieci ombre|seance|spiriti maledetti/.test(t);
+    if (group === "Barriere e anti-dominio") return /barriera|dominio semplice|anti-dominio|amplificazione del dominio|estinzione/.test(t);
+    if (group === "Supporto e applicazioni avanzate") return /supporto|inversa|miracolo|risonanza|hairpin|boogie woogie|black flash/.test(t);
+    return true;
+  }
+  const baseRenderList = renderList;
+  renderList = function(k) {
+    if (k !== "tecniche") { baseRenderList(k); return; }
+    const arr = data.tecniche || [];
+    const visible = arr.map((x,i)=>({x,i}))
+      .filter(o => spoilerAllowed(o.x[0]) && inTechniqueGroup(o.x,techniqueGroup))
+      .filter(o => !query || o.x.join(" ").toLowerCase().includes(query.toLowerCase()));
+    const filters = techniqueGroups.map(g => '<button class="filter '+(g===techniqueGroup?'active':'')+'" data-tech-filter="'+esc(g)+'">'+esc(g)+'</button>').join("");
+    content.innerHTML = pageHead("tecniche","Catalogo organizzato per famiglie di consultazione. Le etichette sono orientative: una tecnica può rientrare in più categorie e non sostituiscono le classificazioni esplicite dell'opera.") +
+      '<div class="filters">'+filters+'</div><div class="filters"><span class="filter">Voci visibili: '+visible.length+'</span><span class="filter">Spoiler: '+(spoilerMode==="anime"?"Solo anime":spoilerMode==="manga"?"Anime e manga":"Tutti gli spoiler")+'</span></div>' +
+      '<div class="grid">'+(visible.map(o=>card(o.x,"tecniche",o.i)).join("")||'<div class="empty">Nessuna tecnica corrisponde al filtro selezionato.</div>')+'</div>';
+  };
+  document.addEventListener("click", e => {
+    const filter = e.target.closest("[data-tech-filter]");
+    if (!filter) return;
+    techniqueGroup = filter.dataset.techFilter;
+    renderList("tecniche");
+  });
+
   // Aggiorna i contatori della home e rende evidente che si tratta di una wiki, non di un gioco.
   const homeNote = document.createElement("div");
   homeNote.className = "notice";
