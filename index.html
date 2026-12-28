@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#09090e"><meta name="description" content="Archivio enciclopedico italiano di Jujutsu Kaisen: personaggi, tecniche maledette, domini, clan, spiriti e strumenti.">
-<title>Jujutsu Kaisen — Archivio Occulto</title>
+<title>Jujutsu Kaisen — The Cursed Era Wiki</title>
 <style>
 :root{--bg:#09090e;--panel:#11111a;--panel2:#171722;--line:#2c2938;--text:#f4f1fa;--muted:#aaa4b8;--red:#d52b4b;--violet:#8e5cff;--cyan:#67d8e8;--gold:#e4bd72;--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#25142f 0,transparent 42%),radial-gradient(ellipse at 5% 35%,#171326 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -218,7 +218,7 @@ function spoilerAllowed(name){
  if(!tag)return true;
  if(spoilerMode==="all")return true;
  if(spoilerMode==="manga")return tag!=="Spoiler manga";
- return tag==="Anime";
+ return tag==="Anime" || tag==="Anime e manga" || tag==="Spoiler anime";
 }
 const previousRenderList=renderList;
 renderList=function(k){
@@ -259,5 +259,6 @@ document.addEventListener("click",e=>{
  const s=e.target.closest("[data-spoiler]");
  if(s){spoilerMode=s.dataset.spoiler;localStorage.setItem("cursedWikiSpoilers",spoilerMode);renderSpoilerSettings();return;}
 });
+renderHome();
 </script>
 </body></html>
