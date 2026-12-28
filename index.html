@@ -156,4 +156,108 @@ function renderSearch(){
 document.getElementById("searchInput").addEventListener("input",e=>{query=e.target.value.trim();if(query)renderSearch();else render();});
 document.getElementById("menuToggle").addEventListener("click",()=>document.getElementById("sidebar").classList.toggle("show"));
 render();
-</script></body></html>
+</script>
+<script>
+/* THE CURSED ERA — ampliamento enciclopedico e protezione spoiler */
+const morePeople = [
+["Shoko Ieiri","Medico · supporto","Medico della scuola di Tokyo e una delle poche persone capaci di usare la tecnica maledetta inversa per curare altri.","Riservata, pragmatica e sarcastica; compagna di gioventù di Gojo e Geto.","Liceo tecnico di Tokyo","Tecnica maledetta inversa applicata alla guarigione.","Anime"],
+["Yoshinobu Gakuganji","Preside · Kyoto","Preside del liceo tecnico di Kyoto e rappresentante della corrente conservatrice.","Rigido e legato alle tradizioni istituzionali.","Liceo tecnico di Kyoto","Tecnica sonora basata sulla chitarra elettrica.","Anime"],
+["Kokichi Muta / Mechamaru","Stregone · Kyoto","Studente di Kyoto che combatte a distanza attraverso corpi meccanici controllati con la propria energia.","La sua condizione fisica influenza profondamente le sue scelte.","Liceo tecnico di Kyoto","Manipolazione di marionette meccaniche; portata eccezionale legata alla Restrizione Celeste.","Anime"],
+["Momo Nishimiya","Stregone · Kyoto","Studentessa di Kyoto che utilizza una scopa come supporto per il volo.","Leale verso i compagni e critica verso le disparità subite dalle streghe.","Liceo tecnico di Kyoto","Manipolazione della scopa e controllo del movimento.","Anime"],
+["Arata Nitta","Stregone · Kyoto","Studente di Kyoto specializzato nel supporto sul campo.","Cauto e collaborativo.","Liceo tecnico di Kyoto","Tecnica che arresta temporaneamente il peggioramento delle ferite; non equivale a una guarigione completa.","Anime"],
+["Riko Amanai","Recipiente del Plasma Stellare","Ragazza destinata a fondersi con Tengen durante il periodo passato di Gojo e Geto.","Vivace e legata alla propria vita quotidiana.","Recipiente del Plasma Stellare","Il suo ruolo è legato al processo di fusione; non è una combattente jujutsu.","Anime"],
+["Misato Kuroi","Assistente","Assistente e figura protettiva di Riko Amanai.","Premurosa e determinata a proteggere Riko.","Associata a Riko Amanai","Competenze pratiche e difensive; nessuna tecnica innata confermata.","Anime"],
+["Junpei Yoshino","Studente","Studente coinvolto negli eventi legati a Mahito e Yuji.","Introverso, sensibile e segnato dal bullismo.","Scuola superiore","Utilizza uno shikigami simile a una medusa; non attribuire una tecnica innata non confermata.","Anime"],
+["Eso","Dipinto della Morte","Uno dei fratelli Dipinti della Morte, risvegliato come incarnazione.","Legato a Kechizu e Choso da un forte senso familiare.","Dipinti della Morte","Tecniche legate al sangue e al veleno in combinazione con Kechizu.","Anime"],
+["Kechizu","Dipinto della Morte","Uno dei fratelli Dipinti della Morte, incarnazione con un corpo non umano.","Segue il fratello Eso.","Dipinti della Morte","Attacchi basati su sangue e corrosione.","Anime"],
+["Smallpox Deity","Spirito maledetto · speciale","Spirito maledetto incontrato durante l'incidente di Shibuya.","Attacca attraverso una tecnica con condizioni rituali specifiche.","Spiriti maledetti","Tecnica con bara, lapide e conto alla rovescia.","Spoiler anime"],
+["Tengen","Entità immortale","Entità che mantiene le barriere fondamentali del mondo del jujutsu e attraversa cicli di evoluzione.","La sua natura e il suo ruolo cambiano nel corso della storia.","Barriere del Giappone","Tecniche di barriera estremamente avanzate; non è un normale stregone da combattimento.","Spoiler manga"],
+["Uraume","Stregone dell'era Heian","Alleato di Sukuna proveniente da un'epoca antica.","Devoto a Sukuna e freddo nei confronti degli avversari.","Alleato di Sukuna","Tecniche basate sul ghiaccio.","Spoiler manga"],
+["Yorozu","Stregone reincarnato","Stregone dell'era Heian reincarnato nel Gioco di Eliminazione.","Ossessionata dal proprio ideale d'amore e dal confronto con Sukuna.","Gioco di Eliminazione","Tecnica della Costruzione con applicazioni avanzate.","Spoiler manga"],
+["Fumihiko Takaba","Stregone risvegliato","Comico coinvolto nel Gioco di Eliminazione, la cui tecnica ha un funzionamento eccezionale.","Eccentrico e guidato dal desiderio di far ridere.","Gioco di Eliminazione","Comico: rende possibile ciò che ritiene sinceramente divertente.","Spoiler manga"],
+["Hana Kurusu / Angel","Stregone reincarnato","Hana condivide il corpo con Angel, stregone di un'epoca passata.","Il rapporto tra ospite e reincarnato è centrale per le sue decisioni.","Gioco di Eliminazione","Estinzione delle tecniche maledette; Jacob's Ladder.","Spoiler manga"],
+["Takako Uro","Stregone reincarnato","Ex comandante di un reparto dell'epoca Heian, reincarnata nel Gioco di Eliminazione.","Porta con sé rancori legati alla propria vita precedente.","Gioco di Eliminazione","Manipolazione della superficie del cielo.","Spoiler manga"],
+["Ryu Ishigori","Stregone reincarnato","Stregone con un output di energia maledetta eccezionale.","Cerca un combattimento che soddisfi il proprio desiderio di pienezza.","Gioco di Eliminazione","Scarica di energia maledetta ad alto output.","Spoiler manga"],
+["Reggie Star","Stregone reincarnato","Partecipante al Gioco di Eliminazione che combatte sfruttando ricevute e contratti.","Calcolatore e strategico.","Gioco di Eliminazione","Contratto: materializza effetti corrispondenti a ciò che è riportato sulle ricevute.","Spoiler manga"],
+["Charles Bernard","Stregone risvegliato","Aspirante mangaka coinvolto nel Gioco di Eliminazione.","Appassionato di manga e frustrato dal mondo editoriale.","Gioco di Eliminazione","Tecnica che consente di vedere frammenti del futuro attraverso il manga sul suo bastone.","Spoiler manga"],
+["Hagane Daido","Partecipante al Gioco di Eliminazione","Spadaccino reincarnato, dotato di grande sensibilità nell'uso della katana.","Si esprime soprattutto attraverso il combattimento.","Gioco di Eliminazione","Abilità di spada eccezionali; nessuna tecnica innata specifica da attribuire senza conferma.","Spoiler manga"],
+["Rokujushi Miyo","Partecipante al Gioco di Eliminazione","Combattente reincarnato con una passione per il sumo.","Ricerca un confronto autentico e diretto.","Gioco di Eliminazione","Dominio semplice particolare e combattimento di sumo.","Spoiler manga"],
+["Dhruv Lakdawalla","Stregone reincarnato","Antico stregone reincarnato e partecipante al Gioco di Eliminazione.","Le informazioni personali sono limitate rispetto ad altri partecipanti.","Gioco di Eliminazione","Tecnica basata su shikigami e traiettorie territoriali.","Spoiler manga"],
+["Noritoshi Kamo (antenato)","Figura storica","Stregone storico associato a esperimenti e atrocità che hanno segnato la storia del jujutsu.","La sua vicenda è legata a una delle identità assunte da Kenjaku.","Clan Kamo","Non confondere il personaggio storico con lo studente omonimo.","Spoiler manga"]
+];
+const moreTechniques = [
+["Proiezione","Naobito e Naoya Zen’in","Tecnica ereditaria che divide un secondo in 24 fotogrammi e impone una sequenza di movimenti predefinita.","Movimento ad alta velocità e controllo del ritmo.","Infrangere la sequenza imposta comporta una penalità.","Anime e manga"],
+["Manipolazione dei Corvi","Mei Mei","Permette di controllare corvi e sfruttarli per osservazione e attacco.","Ricognizione e Bird Strike, che sacrifica un corvo per un attacco devastante.","Dipende dai corvi disponibili e dalle condizioni di impiego.","Anime"],
+["Manipolazione delle Marionette","Kokichi Muta","Controlla corpi meccanici a distanza grazie alla propria energia e alla portata eccezionale ottenuta dalla Restrizione Celeste.","Combattimento remoto, ricognizione e attacchi a distanza.","Distanza e struttura dei corpi controllati incidono sulle possibilità operative.","Anime"],
+["Tecnica dell'Imitazione","Yuta Okkotsu","Consente a Yuta di utilizzare tecniche di altri stregoni tramite Rika, secondo condizioni e limiti specifici.","Versatilità offensiva e difensiva.","Le condizioni di copia e la disponibilità di Rika sono vincoli essenziali.","Anime e manga"],
+["Tecnica di Estinzione","Angel","Annulla tecniche maledette, barriere e fenomeni basati sul jujutsu.","Neutralizzazione di tecniche e Jacob's Ladder.","Efficacia e condizioni dipendono dal fenomeno bersaglio.","Spoiler manga"],
+["Tecnica di Ghiaccio","Uraume","Manipola il ghiaccio per congelare bersagli e aree.","Congelamento, immobilizzazione e attacchi ad area.","Portata ed efficacia dipendono dall'output e dalle condizioni dello scontro.","Spoiler manga"],
+["Tecnica di Kirara — Love Rendezvous","Kirara Hoshi","Applica una sequenza basata sulle stelle della Croce del Sud che regola l'avvicinamento tra bersagli.","Controllo dello spazio e separazione degli avversari.","Richiede di comprendere e rispettare la sequenza assegnata.","Spoiler manga"],
+["Tecnica di Reggie — Contratto","Reggie Star","Materializza oggetti o effetti corrispondenti a ciò che è scritto sulle ricevute.","Evocazione di risorse e attacchi situazionali.","Dipende da ricevute valide e dall'interpretazione del contratto.","Spoiler manga"],
+["Manipolazione del Cielo","Takako Uro","Tratta la superficie del cielo come una superficie tangibile che può essere deformata.","Deviazione degli attacchi e distorsione dello spazio apparente.","Non equivale al controllo illimitato dello spazio.","Spoiler manga"],
+["Tecnica di Kashimo","Hajime Kashimo","Tecnica innata che converte il potenziale elettrico del suo corpo in una manifestazione specifica.","Attacchi elettrici e capacità fisiche eccezionali.","Uso limitato e conseguenze irreversibili secondo le condizioni rivelate nella storia.","Spoiler manga"],
+["Tecnica di Sukuna — Taglio","Ryomen Sukuna","Comprende fendenti distinti, tra cui Dismantle e Cleave, adattati al bersaglio e alle condizioni.","Attacchi a distanza e tagli calibrati sul bersaglio.","Condizioni ed evoluzioni sono rivelate progressivamente nel manga.","Anime e manga"],
+["Tecnica di Sukuna — Fiamma","Ryomen Sukuna","Applicazione legata al fuoco, distinta dai fendenti e mostrata in condizioni specifiche.","Attacco termico ad alta potenza.","Le condizioni complete non sono spiegate immediatamente nell'opera.","Spoiler manga"],
+["Tecnica del Santuario di Yuji","Yuji Itadori","Yuji manifesta una tecnica legata al Santuario, con applicazioni di taglio differenti da quelle di Sukuna.","Attacchi di taglio in combattimento ravvicinato.","La manifestazione e il controllo evolvono nel corso degli eventi.","Spoiler manga"],
+["Tecnica di Charles — G Warstaff","Charles Bernard","Il contatto con il bersaglio consente di vedere frammenti del suo futuro attraverso il manga disegnato sul bastone.","Previsione e lettura dei movimenti.","Richiede contatto e condizioni di attivazione; la visione è progressiva.","Spoiler manga"],
+["Tecnica di Yuki — Massa Stellare","Yuki Tsukumo","Aggiunge massa virtuale a Yuki e a Garuda, aumentando la forza dei loro attacchi.","Combattimento ravvicinato e impiego di Garuda.","La massa virtuale ha condizioni e limiti; non è massa fisica illimitata.","Spoiler manga"]
+];
+const moreDomains = [
+["Gioco della Morte Improvvisa","Kinji Hakari","Dominio a tema pachinko con regole e sequenze di gioco che possono concedere un jackpot.","Il jackpot attiva un periodo di energia maledetta automatica e rigenerazione tramite tecnica inversa.","Spoiler manga"],
+["Autentico Amore Reciproco","Yuta Okkotsu","Dominio con katana che contengono tecniche copiate; Yuta può selezionare una tecnica come effetto garantito.","Tecnica selezionata e arsenale di katana.","Spoiler manga"],
+["Dominio di Yorozu","Yorozu","Dominio associato alla tecnica della Costruzione e alle sue applicazioni avanzate.","Le informazioni sull'effetto garantito vanno trattate con cautela e non completate per supposizione.","Spoiler manga"]
+];
+people.push(...morePeople);
+techniques.push(...moreTechniques);
+domains.push(...moreDomains);
+const spoilerMeta = new Map();
+for(const row of [...morePeople,...moreTechniques,...moreDomains]) spoilerMeta.set(row[0],row[row.length-1]);
+let spoilerMode=localStorage.getItem("cursedWikiSpoilers")||"anime";
+function spoilerAllowed(name){
+ const tag=spoilerMeta.get(name);
+ if(!tag)return true;
+ if(spoilerMode==="all")return true;
+ if(spoilerMode==="manga")return tag!=="Spoiler manga";
+ return tag==="Anime";
+}
+const previousRenderList=renderList;
+renderList=function(k){
+ const arr=data[k]||[];
+ const visible=arr.map((x,i)=>({x,i})).filter(o=>spoilerAllowed(o.x[0])&&(!query||o.x.join(" ").toLowerCase().includes(query.toLowerCase())));
+ const desc={personaggi:"Archivio dei personaggi: studenti, docenti, stregoni, reincarnati e spiriti. Le schede distinguono fatti espliciti e informazioni non chiarite.",tecniche:"Catalogo delle tecniche e delle applicazioni. Le abilità di utilizzatori diversi restano separate.",domini:"Domini conosciuti, con effetto garantito indicato soltanto quando è documentato.",maledizioni:"Spiriti maledetti, incarnazioni e fenomeni collegati.",clan:"Famiglie principali, membri e tecniche ereditarie. I rapporti non confermati non vengono inventati.",armi:"Strumenti maledetti e oggetti noti, con proprietà e condizioni d'uso.",concetti:"Glossario dei principi dell'energia maledetta, delle barriere e delle tecniche avanzate."}[k]||"";
+ content.innerHTML=pageHead(k,desc)+'<div class="filters"><span class="filter">Voci visibili: '+visible.length+'</span><span class="filter">Spoiler: '+(spoilerMode==="anime"?"Solo anime":spoilerMode==="manga"?"Anime e manga":"Tutti")+'</span></div><div class="grid">'+(visible.map(o=>card(o.x,k,o.i)).join("")||'<div class="empty">Nessuna voce visibile con questo livello spoiler o con questa ricerca.</div>')+'</div>';
+};
+const previousSearch=renderSearch;
+renderSearch=function(){
+ const q=query.toLowerCase();
+ const groups=Object.entries(data).map(([k,arr])=>({k,items:arr.map((x,i)=>({x,i})).filter(o=>spoilerAllowed(o.x[0])&&o.x.join(" ").toLowerCase().includes(q))})).filter(g=>g.items.length);
+ content.innerHTML=pageHead("personaggi","Risultati filtrati in base al livello spoiler selezionato: "+query)+groups.map(g=>'<div class="sectionhead"><div><h2>'+esc(titles[g.k]||g.k)+'</h2><p>'+g.items.length+' voci</p></div></div><div class="grid">'+g.items.map(o=>card(o.x,g.k,o.i)).join("")+'</div>').join("")||'<div class="empty">Nessun risultato visibile. Controlla il livello spoiler o prova un altro termine.</div>';
+};
+const previousDetail=detail;
+detail=function(k,i){
+ const item=data[k]&&data[k][i];if(!item)return;
+ if(!spoilerAllowed(item[0])){content.innerHTML='<div class="empty">Questa scheda contiene spoiler non consentiti dalla modalità selezionata.</div>';return;}
+ const labels={personaggi:["Ruolo e classificazione","Descrizione e origini","Personalità e storia","Affiliazione e legami","Capacità e tecniche","Approfondimenti","Livello spoiler"],tecniche:["Utilizzatore / categoria","Funzionamento","Applicazioni","Limiti e condizioni","Livello spoiler"],domini:["Utilizzatore","Aspetto e funzionamento","Effetto garantito / note","Livello spoiler"],maledizioni:["Classificazione","Origine / comportamento","Capacità e tecniche"],clan:["Descrizione","Membri e legami","Tecniche e tratti"],armi:["Categoria e descrizione","Proprietà e funzionamento"],concetti:["Definizione","Spiegazione"]};
+ const vals=item.slice(1),names=labels[k]||[];
+ content.innerHTML='<div class="detail"><button class="btn back" data-page="'+k+'">← Torna a '+esc(titles[k]||k)+'</button><div class="eyebrow">DOSSIER · '+esc(titles[k]||k)+'</div><h1>'+esc(item[0])+'</h1><p class="lead">'+esc(vals[1]||vals[0]||"Voce enciclopedica.")+'</p><div class="detailgrid">'+vals.map((v,j)=>'<div class="info"><b>'+esc(names[j]||"Informazione documentata")+'</b><span>'+esc(v)+'</span></div>').join("")+'</div><div class="article"><h2>Attendibilità e note</h2><p>Le informazioni sono riassunti originali. Se un dettaglio non è spiegato chiaramente nell’opera, viene indicato come non confermato invece di completarlo con ipotesi.</p></div></div>';
+ window.scrollTo({top:0,behavior:"smooth"});
+};
+titles.impostazioni="Impostazioni spoiler";
+const spoilerButton=document.createElement("button");
+spoilerButton.className="navbtn";spoilerButton.dataset.page="impostazioni";spoilerButton.innerHTML='<span class="ico">⚙</span>Impostazioni spoiler';
+document.getElementById("sidebar").appendChild(spoilerButton);
+function renderSpoilerSettings(){
+ content.innerHTML=pageHead("impostazioni","Scegli quali rivelazioni mostrare. La preferenza viene conservata su questo dispositivo.")+
+ '<div class="article"><h2>Livello spoiler</h2><p>La modalità Solo anime nasconde le voci contrassegnate come spoiler del manga.</p><div class="filters"><button class="btn '+(spoilerMode==="anime"?"primary":"")+'" data-spoiler="anime">Solo anime</button><button class="btn '+(spoilerMode==="manga"?"primary":"")+'" data-spoiler="manga">Anime e manga</button><button class="btn '+(spoilerMode==="all"?"primary":"")+'" data-spoiler="all">Tutti gli spoiler</button></div><p class="notice">La preferenza è salvata localmente nel browser. Non viene creato un account e non vengono inviati dati personali.</p></div><div class="article"><h2>Metodo editoriale</h2><ul><li>Fatti espliciti separati da interpretazioni.</li><li>Nessuna genealogia inventata.</li><li>Effetti garantiti dei domini indicati solo quando noti.</li><li>Immagini ufficiali non copiate senza autorizzazione.</li></ul></div>';
+}
+const oldPageRender=render;
+render=function(){
+ if(page==="impostazioni"){document.querySelectorAll(".navbtn").forEach(b=>b.classList.toggle("active",b.dataset.page===page));renderSpoilerSettings();window.scrollTo({top:0,behavior:"smooth"});return;}
+ oldPageRender();
+};
+document.addEventListener("click",e=>{
+ const s=e.target.closest("[data-spoiler]");
+ if(s){spoilerMode=s.dataset.spoiler;localStorage.setItem("cursedWikiSpoilers",spoilerMode);renderSpoilerSettings();return;}
+});
+</script>
+</body></html>
