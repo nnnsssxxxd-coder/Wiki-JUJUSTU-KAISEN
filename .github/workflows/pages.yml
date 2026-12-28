@@ -28,8 +28,8 @@ jobs:
           node --check data/extended-catalog.js
       - name: Configure Pages
         uses: actions/configure-pages@v5
-          with:
-            enablement: true
+        with:
+          enablement: true
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
