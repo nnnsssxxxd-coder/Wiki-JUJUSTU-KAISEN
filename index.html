@@ -212,6 +212,10 @@ techniques.push(...moreTechniques);
 domains.push(...moreDomains);
 const spoilerMeta = new Map();
 for(const row of [...morePeople,...moreTechniques,...moreDomains]) spoilerMeta.set(row[0],row[row.length-1]);
+for(const name of ["Yuki Tsukumo","Kinji Hakari","Hiromi Higuruma","Hajime Kashimo","Fumihiko Takaba","Hana Kurusu / Angel","Takako Uro","Ryu Ishigori","Reggie Star","Charles Bernard","Dhruv Lakdawalla","Kurourushi","Tengen","Yorozu"]) spoilerMeta.set(name,"Spoiler manga");
+for(const name of ["Autentico Amore Reciproco","Sentenza Mortale","Idle Death Gamble","Self-Embodiment of Perfection","Horizon of the Captivating Skandha"]) spoilerMeta.set(name,"Spoiler manga");
+for(const name of ["Tecnica di Takaba","Tecnica di Angel","Tecnica di Kirara","Tecnica di Uro","Tecnica di Kashimo","Tecnica di Higuruma"]) spoilerMeta.set(name,"Spoiler manga");
+
 let spoilerMode=localStorage.getItem("cursedWikiSpoilers")||"anime";
 function spoilerAllowed(name){
  const tag=spoilerMeta.get(name);
