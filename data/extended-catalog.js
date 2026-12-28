@@ -163,6 +163,216 @@
     renderList("tecniche");
   });
 
+
+  // Illustrazioni vettoriali originali e dossier editoriali: nessun fotogramma o ritratto ufficiale copiato.
+  const characterDossiers = {
+    "Yuji Itadori": {
+      appearance:"Ragazzo atletico, con capelli rosa chiaro e uniforme scolastica scura. La sua postura e il suo stile di combattimento riflettono una formazione prevalentemente fisica.",
+      personality:"Empatico, diretto e ostinatamente disposto a proteggere gli altri. Il suo senso di responsabilità è spesso in conflitto con la brutalità del mondo degli stregoni.",
+      history:"La vicenda comincia quando ingerisce un dito maledetto per salvare i compagni. Diventa il ricettacolo di Sukuna e viene inserito nel mondo del jujutsu sotto la supervisione di Gojo.",
+      affiliation:"Liceo tecnico di Tokyo, primo anno. Compagni di squadra: Megumi Fushiguro e Nobara Kugisaki.",
+      techniques:"Rinforzo con energia maledetta, Divergent Fist e Black Flash. Le applicazioni successive sono da consultare nella modalità manga.",
+      strengths:"Capacità fisiche innate, grande resistenza, adattabilità e notevole capacità di apprendere durante gli scontri.",
+      limits:"All'inizio della storia non possiede una tecnica innata propria; deve imparare a controllare l'energia maledetta e affronta il rischio legato alla presenza di Sukuna.",
+      relations:"Legami centrali con Megumi, Nobara, Gojo e Nanami. Altri legami familiari sono approfonditi solo nelle schede con spoiler manga.",
+      events:"L'incidente del dito maledetto, l'addestramento con Gojo, l'evento di scambio tra le scuole e l'incidente di Shibuya."
+    },
+    "Megumi Fushiguro": {
+      appearance:"Studente dai capelli neri, corti e appuntiti, con uniforme scura. Combatte spesso mantenendo distanza e usando gesti manuali per evocare gli shikigami.",
+      personality:"Riservato, razionale e severo con sé stesso. È disposto a correre rischi estremi per proteggere le persone che ritiene meritevoli.",
+      history:"Viene cresciuto lontano dalle gerarchie del clan Zen’in e seguito da Satoru Gojo. La sua eredità è legata alla Tecnica delle Dieci Ombre.",
+      affiliation:"Liceo tecnico di Tokyo, primo anno; legame genealogico con il clan Zen’in.",
+      techniques:"Tecnica delle Dieci Ombre: evoca shikigami attraverso le ombre. Tra le manifestazioni note figurano i cani divini, Nue, Rospo, Grande Serpente, Max Elephant e Mahoraga.",
+      strengths:"Versatilità tattica, capacità di usare l'ambiente e gli shikigami in combinazione, buona lettura del combattimento.",
+      limits:"Le evocazioni richiedono energia e condizioni specifiche; la perdita di uno shikigami può modificare il repertorio disponibile. Il dominio iniziale è incompleto.",
+      relations:"Compagno di Yuji e Nobara; allievo di Gojo. Il suo rapporto con il clan Zen’in è un elemento importante della sua storia.",
+      events:"Primo incontro con Yuji, evento di scambio, indagini sulle maledizioni e sviluppo del Giardino delle Ombre Chimere."
+    },
+    "Nobara Kugisaki": {
+      appearance:"Studentessa con capelli castano-aranciati, uniforme scolastica e strumenti da combattimento costituiti da martello, chiodi e bambola di paglia.",
+      personality:"Fiera, schietta e indipendente. Tiene alla propria identità e rifiuta di rinunciare ai propri valori per compiacere gli altri.",
+      history:"Lascia il proprio paese per frequentare il liceo tecnico di Tokyo. Il suo passato e il rapporto con Saori e Fumi spiegano parte delle sue motivazioni.",
+      affiliation:"Liceo tecnico di Tokyo, primo anno.",
+      techniques:"Tecnica della bambola di paglia, Risonanza e Hairpin. Può usare un collegamento tra una parte del bersaglio e il rituale per colpire a distanza.",
+      strengths:"Creatività, precisione, capacità di sfruttare collegamenti indiretti e determinazione sotto pressione.",
+      limits:"L'efficacia dipende dalla disponibilità di un collegamento valido e dalla possibilità di preparare o colpire con i chiodi.",
+      relations:"Compagna di Yuji e Megumi; legame significativo con Saori e Fumi.",
+      events:"Ingresso nella scuola di Tokyo, missioni iniziali con Yuji e Megumi e scontro con le maledizioni durante gli eventi di Shibuya."
+    },
+    "Satoru Gojo": {
+      appearance:"Uomo molto alto, capelli bianchi e occhi azzurri particolarmente distintivi. Indossa spesso una benda o una copertura sugli occhi.",
+      personality:"Provocatorio, ironico e sicuro di sé. Dietro il comportamento leggero ha una visione critica del sistema gerarchico degli stregoni.",
+      history:"Membro del clan Gojo e portatore dei Sei Occhi e della tecnica dell'Illimitato. Il passato con Suguru Geto e Riko Amanai segna profondamente la sua visione del mondo.",
+      affiliation:"Liceo tecnico di Tokyo, docente; clan Gojo.",
+      techniques:"Illimitato: Infinito, Tecnica Maledetta Lapse: Blu, Tecnica Maledetta Reversal: Rosso e Hollow Purple. Dominio: Vuoto Incommensurabile.",
+      strengths:"Controllo eccezionale dell'energia maledetta, percezione dei Sei Occhi e combinazione di difesa, mobilità e potenza offensiva.",
+      limits:"Le tecniche più complesse richiedono controllo e condizioni precise. L'Infinito non va descritto come immunità assoluta a qualsiasi fenomeno.",
+      relations:"Legami fondamentali con Suguru Geto, Shoko Ieiri, i suoi studenti e il clan Gojo.",
+      events:"Arco del passato di Gojo, Jujutsu Kaisen 0, formazione degli studenti e incidente di Shibuya."
+    },
+    "Ryomen Sukuna": {
+      appearance:"Nella manifestazione attraverso un ricettacolo presenta segni e tatuaggi scuri sul volto e sul corpo. La sua forma originaria è descritta nel manga e contiene spoiler.",
+      personality:"Crudele, arrogante e dominato dal proprio piacere e dalla propria volontà. Non mostra rispetto per le convenzioni morali umane.",
+      history:"Antico stregone dell'era Heian, ricordato come Re delle Maledizioni. Dopo la morte, le sue dita diventano oggetti maledetti di livello speciale.",
+      affiliation:"Stregone dell'era Heian; legato ai ricettacoli attraverso le dita maledette.",
+      techniques:"Tecniche di taglio comunemente identificate come Dismantle e Cleave; capacità legate al fuoco; Dominio: Santuario Malevolo. Alcune applicazioni sono manga-only.",
+      strengths:"Riserva e output di energia maledetta eccezionali, esperienza di combattimento, precisione e conoscenza avanzata del jujutsu.",
+      limits:"Le condizioni del ricettacolo e i vincoli imposti dalle circostanze narrative incidono sulle sue possibilità; evitare di attribuirgli onnipotenza.",
+      relations:"Rapporto centrale con Yuji Itadori come ricettacolo; interazioni decisive con Megumi e gli stregoni contemporanei.",
+      events:"Dita maledette, incarnazione attraverso Yuji, eventi di Shibuya e arco conclusivo del manga.",
+      spoiler:"Spoiler manga"
+    },
+    "Yuta Okkotsu": {
+      appearance:"Giovane dai capelli neri, corporatura esile e uniforme scura. Combatte spesso con una katana e con la manifestazione di Rika.",
+      personality:"Gentile e inizialmente insicuro, ma capace di grande determinazione quando deve proteggere qualcuno.",
+      history:"Protagonista di Jujutsu Kaisen 0. La maledizione legata a Rika Orimoto lo conduce alla scuola di Tokyo, dove impara a gestire la propria energia.",
+      affiliation:"Liceo tecnico di Tokyo, secondo anno; stregone di grado speciale.",
+      techniques:"Manifestazione di Rika e capacità di copia in condizioni specifiche. Il repertorio e i limiti della copia sono approfonditi nel manga.",
+      strengths:"Enorme quantità di energia maledetta, versatilità, capacità di supporto e combattimento ravvicinato.",
+      limits:"La copia non va intesa come accesso senza condizioni a qualsiasi tecnica; il suo funzionamento dipende da requisiti e limiti mostrati nell'opera.",
+      relations:"Legame centrale con Rika Orimoto; rapporto di fiducia con Maki, Toge, Panda e gli altri studenti.",
+      events:"Jujutsu Kaisen 0, addestramento all'estero e partecipazione agli eventi successivi della storia.",
+      spoiler:"Anime e manga"
+    },
+    "Maki Zen’in": {
+      appearance:"Studentessa con occhiali e capelli scuri, addestrata nell'uso di armi. L'aspetto cambia nel corso della storia, soprattutto negli archi manga.",
+      personality:"Determinata, competitiva e indipendente. Rifiuta la discriminazione subita nel clan e vuole dimostrare il proprio valore.",
+      history:"Nasce nel clan Zen’in con una quantità di energia maledetta estremamente ridotta. La Restrizione Celeste è centrale nella sua evoluzione.",
+      affiliation:"Liceo tecnico di Tokyo, secondo anno; clan Zen’in.",
+      techniques:"Non possiede una tecnica innata conosciuta. Compensa con capacità fisiche, addestramento e strumenti maledetti.",
+      strengths:"Abilità marziali, percezione e uso degli strumenti; la Restrizione Celeste comporta capacità fisiche fuori dal comune.",
+      limits:"Le sue condizioni iniziali la escludono da molte pratiche convenzionali del jujutsu e la costringono a dipendere da preparazione e attrezzatura.",
+      relations:"Sorella gemella di Mai; rapporti importanti con gli studenti di Tokyo e con il clan Zen’in.",
+      events:"Evento di scambio, missioni con gli studenti e conflitti interni al clan Zen’in.",
+      spoiler:"Anime e manga"
+    },
+    "Kento Nanami": {
+      appearance:"Uomo adulto con capelli biondi pettinati all'indietro, occhiali e abito da lavoro. Usa una lama avvolta in un tessuto.",
+      personality:"Pragmatico, disciplinato e poco incline alle formalità. Considera il lavoro da stregone un mestiere pericoloso e protegge i più giovani.",
+      history:"Dopo aver lasciato il mondo del jujutsu prova a vivere da impiegato, ma torna a fare lo stregone perché trova significato nell'aiutare gli altri.",
+      affiliation:"Stregone di primo grado; collaboratore del liceo tecnico di Tokyo.",
+      techniques:"Tecnica del Rapporto 7:3: individua un punto debole imponendo una proporzione sette a tre sul bersaglio.",
+      strengths:"Esperienza, disciplina, lettura dei punti deboli e grande affidabilità in missione.",
+      limits:"La tecnica richiede di individuare e raggiungere il punto di rapporto; non è una garanzia di vittoria contro ogni avversario.",
+      relations:"Mentore di Yuji; rapporto professionale con Gojo e gli altri stregoni di Tokyo.",
+      events:"Missioni con Yuji, indagine sui dipinti della morte e incidente di Shibuya."
+    },
+    "Choso": {
+      appearance:"Uomo dai capelli scuri raccolti, con segni distintivi sul volto e abiti tradizionali. La sua fisionomia riflette la natura ibrida della sua origine.",
+      personality:"Serio e concentrato, ma profondamente protettivo nei confronti dei fratelli.",
+      history:"È uno dei Dipinti della Morte, incarnazioni nate dall'unione di elementi umani e maledetti. La sua percezione dei legami familiari guida le sue decisioni.",
+      affiliation:"Dipinti della Morte; successivamente alleato di Yuji.",
+      techniques:"Manipolazione del Sangue, con applicazioni come Piercing Blood e Flowing Red Scale.",
+      strengths:"Controllo del sangue, attacchi a distanza, potenziamento fisico e particolare fisiologia da incarnazione.",
+      limits:"Le applicazioni dipendono dal controllo e dalla disponibilità di sangue; i costi e le condizioni variano in base alla tecnica.",
+      relations:"Fratello di Eso e Kechizu; il rapporto con Yuji assume un significato decisivo nel manga.",
+      events:"Arco dei Dipinti della Morte e Gioco di Eliminazione.",
+      spoiler:"Spoiler manga"
+    },
+    "Toji Fushiguro": {
+      appearance:"Uomo adulto molto muscoloso, capelli neri e abbigliamento semplice. Porta con sé un arsenale di strumenti maledetti.",
+      personality:"Freddo, pragmatico e abile nel valutare i punti deboli degli avversari.",
+      history:"Nato nel clan Zen’in, possiede una Restrizione Celeste che elimina la sua energia maledetta in cambio di capacità fisiche eccezionali.",
+      affiliation:"Origine nel clan Zen’in; mercenario e assassino di stregoni.",
+      techniques:"Non possiede una tecnica maledetta innata nota. Si affida a sensi, preparazione e strumenti come la Lancia Invertita del Cielo e la Nube Giocosa.",
+      strengths:"Velocità, forza, furtività e capacità di pianificare contro avversari dotati di tecniche.",
+      limits:"La sua strategia dipende da informazioni, equipaggiamento e preparazione; non dispone delle normali risorse energetiche degli stregoni.",
+      relations:"Padre di Megumi Fushiguro; legami complessi con il clan Zen’in.",
+      events:"Arco del passato di Gojo e successivi eventi legati alla sua evocazione."
+    }
+  };
+
+  function cursedArt(name, kind) {
+    let h = 0;
+    for (let i=0;i<name.length;i++) h = (h*31 + name.charCodeAt(i)) >>> 0;
+    const hue = 258 + (h % 48);
+    const hue2 = 330 + (h % 22);
+    const glyph = name.trim().split(/\s+/).map(w=>w[0]).slice(0,2).join("").toUpperCase();
+    const id = "g" + h.toString(16);
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" role="img" aria-label="Illustrazione simbolica originale per '+esc(name)+'"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="1" y2="1"><stop stop-color="hsl('+hue+',75%,25%)"/><stop offset="1" stop-color="hsl('+hue2+',78%,15%)"/></linearGradient><radialGradient id="a'+id+'"><stop stop-color="#f3d9ff" stop-opacity=".85"/><stop offset=".25" stop-color="#b879ff" stop-opacity=".4"/><stop offset="1" stop-color="#8e5cff" stop-opacity="0"/></radialGradient></defs><rect width="360" height="420" rx="28" fill="#0b0913"/><rect x="10" y="10" width="340" height="400" rx="22" fill="url(#'+id+')" stroke="#c7a2ff" stroke-opacity=".5"/><circle cx="180" cy="170" r="150" fill="url(#a'+id+')"/><path d="M32 330 Q80 270 120 305 L155 245 L205 245 L240 305 Q290 270 328 330 L328 390 L32 390Z" fill="#090812" stroke="#e5c7ff" stroke-opacity=".6" stroke-width="3"/><path d="M116 170 Q105 95 180 85 Q255 95 244 170 L232 235 Q180 280 128 235Z" fill="#100d1c" stroke="#e2c6ff" stroke-width="4"/><path d="M118 160 Q145 100 180 125 Q220 95 242 160" fill="none" stroke="#bfa0ff" stroke-width="13" stroke-linecap="round"/><path d="M142 184 L164 184 M196 184 L218 184" stroke="#f2dfff" stroke-width="5" stroke-linecap="round"/><path d="M165 222 Q180 232 195 222" fill="none" stroke="#d7aaff" stroke-width="4" stroke-linecap="round"/><path d="M28 70 L80 70 L80 28 M332 350 L280 350 L280 392" fill="none" stroke="#ff6d9b" stroke-width="2" opacity=".8"/><circle cx="180" cy="310" r="28" fill="#a96cff" opacity=".15"/><text x="180" y="320" text-anchor="middle" fill="#f7eaff" font-size="27" font-family="system-ui" font-weight="800" letter-spacing="2">'+esc(glyph)+'</text><text x="180" y="375" text-anchor="middle" fill="#eadbff" opacity=".78" font-size="10" font-family="system-ui" letter-spacing="3">CURSED ARCHIVE</text></svg>';
+    return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+  }
+
+  function artPanel(name, kind, small) {
+    return '<div class="art-panel '+(small?'art-small':'')+'"><img loading="lazy" decoding="async" src="'+cursedArt(name,kind)+'" alt="Illustrazione simbolica originale dedicata a '+esc(name)+'"><span>ILLUSTRAZIONE ORIGINALE · NON UFFICIALE</span></div>';
+  }
+
+  card = function(item,type,i) {
+    const name=item[0], sub=item[1]||"Voce enciclopedica", desc=item[2]||"";
+    return '<article class="card cursed-card"><div class="card-art">'+artPanel(name,type,true)+'</div><div class="card-copy"><div class="cardtop"><div><h3>'+esc(name)+'</h3><small>'+esc(sub)+'</small></div></div><p>'+esc(desc)+'</p><div class="tagrow"><span class="tag">'+esc(titles[type]||type)+'</span></div><button class="openlink" data-detail="'+esc(type)+'" data-index="'+i+'">Apri dossier completo <span aria-hidden="true">↗</span></button></div></article>';
+  };
+
+  detail = function(k,i) {
+    const item=data[k]&&data[k][i];
+    if(!item) return;
+    if(!spoilerAllowed(item[0])) {
+      content.innerHTML='<div class="empty">Questa scheda contiene spoiler non consentiti dalla modalità selezionata.</div>';
+      return;
+    }
+    const names={
+      personaggi:["Ruolo e classificazione","Descrizione generale","Storia e caratterizzazione","Affiliazione e origine","Tecniche e capacità"],
+      tecniche:["Utilizzatore / categoria","Funzionamento","Applicazioni e varianti","Limiti e condizioni"],
+      domini:["Utilizzatore","Struttura e funzionamento","Effetto garantito / caratteristiche","Note e condizioni"],
+      maledizioni:["Classificazione","Origine tematica","Abilità note"],
+      clan:["Descrizione","Membri e legami","Tecniche e tratti"],
+      armi:["Descrizione","Proprietà e impiego"],
+      concetti:["Definizione","Spiegazione"]
+    };
+    const vals=item.slice(1);
+    const dossier=characterDossiers[item[0]];
+    const extras=dossier ? [
+      ["Aspetto",dossier.appearance],["Personalità",dossier.personality],["Storia e origini",dossier.history],
+      ["Affiliazione",dossier.affiliation],["Tecniche e capacità",dossier.techniques],
+      ["Punti di forza",dossier.strengths],["Limiti e debolezze",dossier.limits],
+      ["Relazioni",dossier.relations],["Avvenimenti importanti",dossier.events]
+    ] : [];
+    const core=vals.map((v,j)=>'<div class="info"><b>'+esc((names[k]||[])[j]||"Informazione documentata")+'</b><span>'+esc(v)+'</span></div>').join("");
+    const extra=extras.map(pair=>'<div class="info dossier-info"><b>'+esc(pair[0])+'</b><span>'+esc(pair[1])+'</span></div>').join("");
+    const spoiler=dossier&&dossier.spoiler ? dossier.spoiler : (spoilerMeta.get(item[0])||"Nessuna etichetta spoiler specifica");
+    content.innerHTML='<section class="detail dossier"><button class="btn back" data-page="'+esc(k)+'">← Torna a '+esc(titles[k]||k)+'</button><div class="detail-hero">'+artPanel(item[0],k,false)+'<div class="detail-intro"><div class="eyebrow">DOSSIER ENCICLOPEDICO · '+esc(titles[k]||k)+'</div><h1>'+esc(item[0])+'</h1><p class="lead">'+esc(vals[1]||vals[0]||"Voce dell’archivio.")+'</p><div class="tagrow"><span class="tag">'+esc(vals[0]||"Archivio")+'</span><span class="tag">'+esc(spoiler)+'</span></div></div></div><div class="sectionhead"><div><h2>Profilo e informazioni</h2><p>Informazioni riportate nell’opera e riassunte in forma originale.</p></div></div><div class="detailgrid">'+core+extra+'</div><div class="article"><h2>Nota di accuratezza</h2><p>Le informazioni non chiarite esplicitamente dall’opera non vengono completate con supposizioni. Le schede non ancora approfondite mostrano soltanto i dati disponibili: non sono presentate come dossier completi.</p><p class="art-note">Le immagini sono illustrazioni vettoriali simboliche originali create per questa wiki; non sono ritratti ufficiali né immagini tratte dall’anime o dal manga.</p></div></section>';
+    window.scrollTo({top:0,behavior:"smooth"});
+  };
+
+  const visualStyle=document.createElement("style");
+  visualStyle.textContent = [
+    ".cursed-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;padding:12px;min-height:180px}",
+    ".card-art{min-width:0}.art-panel{position:relative;overflow:hidden;border:1px solid #8e5cff55;border-radius:18px;background:#100c19;box-shadow:0 0 24px #8e5cff18}",
+    ".art-panel img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:6/7}",
+    ".art-panel>span{position:absolute;left:6px;right:6px;bottom:6px;text-align:center;font-size:7px;letter-spacing:.11em;color:#e8d8ff;background:#090710c9;border:1px solid #9c76d955;border-radius:5px;padding:4px 2px}",
+    ".art-small{height:150px}.card-copy{min-width:0}.card-copy .cardtop{margin:4px 0 8px}.card-copy p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}",
+    ".detail-hero{display:grid;grid-template-columns:minmax(180px,280px) minmax(0,1fr);gap:26px;align-items:center;margin:14px 0 30px}",
+    ".detail-hero .art-panel{max-width:280px;width:100%;box-shadow:0 0 35px #8e5cff25}.detail-hero .art-panel img{aspect-ratio:6/7}",
+    ".detail-intro h1{font-size:clamp(34px,5vw,54px);line-height:1.04;margin:12px 0}.detail-intro .lead{max-width:720px}",
+    ".dossier .detailgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.dossier-info{background:linear-gradient(145deg,#191323,#111019);border-color:#5b426f}",
+    ".art-note{font-size:11px;color:#a89bb8!important}",
+    ".main{animation:pageArrive .28s ease both}@keyframes pageArrive{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}",
+    ".sidebar.show{animation:sidebarArrive .2s ease both}@keyframes sidebarArrive{from{transform:translateX(-12px);opacity:.5}to{transform:translateX(0);opacity:1}}",
+    "@media(max-width:950px){.cursed-card{grid-template-columns:96px minmax(0,1fr)}.art-small{height:136px}}",
+    "@media(max-width:680px){.cursed-card{grid-template-columns:104px minmax(0,1fr);gap:12px}.art-small{height:144px}.detail-hero{grid-template-columns:1fr;gap:16px}.detail-hero .art-panel{max-width:100%;max-height:360px}.detail-hero .art-panel img{max-height:360px;object-position:center 35%}.dossier .detailgrid{grid-template-columns:1fr}.detail-intro h1{font-size:36px}}",
+    "@media(max-width:390px){.cursed-card{grid-template-columns:86px minmax(0,1fr);padding:9px;gap:9px}.art-small{height:126px}.card-copy p{font-size:12px}}"
+  ].join("");
+  document.head.appendChild(visualStyle);
+
+  const mobileMenu=document.getElementById("menuToggle");
+  if(mobileMenu) {
+    mobileMenu.setAttribute("aria-expanded","false");
+    mobileMenu.addEventListener("click",()=>mobileMenu.setAttribute("aria-expanded",document.getElementById("sidebar").classList.contains("show")?"true":"false"));
+  }
+  document.addEventListener("keydown",e=>{
+    if(e.key==="Escape") {
+      const nav=document.getElementById("sidebar");
+      if(nav) nav.classList.remove("show");
+      if(mobileMenu) mobileMenu.setAttribute("aria-expanded","false");
+    }
+  });
+  document.addEventListener("click",e=>{
+    const nav=document.getElementById("sidebar");
+    if(window.innerWidth<=680 && nav && nav.classList.contains("show") && !e.target.closest("#sidebar") && !e.target.closest("#menuToggle")) {
+      nav.classList.remove("show");
+      if(mobileMenu) mobileMenu.setAttribute("aria-expanded","false");
+    }
+  });
+
   // Aggiorna i contatori della home e rende evidente che si tratta di una wiki, non di un gioco.
   const homeNote = document.createElement("div");
   homeNote.className = "notice";
