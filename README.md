@@ -14,6 +14,8 @@ Enciclopedia fan-made in italiano dedicata all'universo di **Jujutsu Kaisen**.
 - Gradi e gerarchie.
 - Ricerca trasversale nell'archivio.
 - Preferenza spoiler: Solo anime, Anime e manga, Tutti gli spoiler.
+- Cronologia degli archi e delle epoche, con ordine narrativo e senza date non confermate.
+- Modulo dati aggiuntivo in `data/extended-catalog.js`, separato dall'interfaccia e caricato dopo l'archivio principale.
 
 ## Avvio locale
 Apri `index.html` in un browser moderno. Non sono richiesti framework, build o dipendenze esterne.
@@ -35,8 +37,13 @@ Fonti di riferimento:
 ## Immagini e diritti
 Le immagini trovate tramite motori di ricerca non sono automaticamente libere da copyright. Non vengono incorporate tavole, fotogrammi o illustrazioni ufficiali senza autorizzazione. L'identità visiva attuale utilizza elementi grafici originali CSS; immagini di personaggi potranno essere aggiunte solo se autorizzate o con licenza compatibile.
 
+## Architettura
+- `index.html`: interfaccia, navigazione, ricerca e componenti di consultazione.
+- `data/extended-catalog.js`: modulo aggiuntivo per tecniche, maledizioni, strumenti e cronologia.
+- Nessun framework o servizio remoto richiesto per la consultazione locale.
+
 ## Stato del progetto
-La Wiki è in sviluppo progressivo. La revisione attuale amplia l'archivio e aggiunge il controllo degli spoiler. Il numero di voci presenti non rappresenta ancora la totalità di personaggi, tecniche, domini e strumenti canonici. Le voci devono essere revisionate e ampliate prima di definirsi complete.
+La Wiki è in sviluppo progressivo. La revisione attuale amplia il catalogo con nuove tecniche, maledizioni, strumenti e una cronologia consultabile; mantiene il controllo degli spoiler e separa i nuovi contenuti in un modulo dati dedicato. Il numero di voci presenti non rappresenta ancora la totalità di personaggi, tecniche, domini e strumenti canonici. Le voci devono essere revisionate e ampliate prima di definirsi complete.
 
 ## Disclaimer
 Progetto fan-made non ufficiale, senza affiliazione con Gege Akutami, Shueisha, MAPPA o altri titolari dei diritti. Jujutsu Kaisen e i relativi personaggi e marchi appartengono ai rispettivi proprietari.
