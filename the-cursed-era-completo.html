@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090e"><meta name="description" content="Archivio enciclopedico italiano di Jujutsu Kaisen: personaggi, tecniche maledette, domini, clan, spiriti e strumenti.">
+<title>Jujutsu Kaisen — The Cursed Era Wiki</title>
+<style>
+:root{--bg:#09090e;--panel:#11111a;--panel2:#171722;--line:#2c2938;--text:#f4f1fa;--muted:#aaa4b8;--red:#d52b4b;--violet:#8e5cff;--cyan:#67d8e8;--gold:#e4bd72;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#25142f 0,transparent 42%),radial-gradient(ellipse at 5% 35%,#171326 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input{font:inherit}a{color:inherit}.shell{min-height:100vh}.topbar{height:72px;display:flex;align-items:center;gap:18px;padding:0 28px;border-bottom:1px solid #ffffff12;background:#09090edb;backdrop-filter:blur(16px);position:sticky;top:0;z-index:20}.brand{display:flex;align-items:center;gap:12px;min-width:245px;text-decoration:none}.sigil{width:38px;height:38px;border:1px solid var(--red);border-radius:11px;display:grid;place-items:center;color:#ff6a7d;font-size:21px;box-shadow:0 0 22px #d52b4b33}.brand strong{display:block;letter-spacing:.13em;font-size:12px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.2em}.search{max-width:560px;flex:1;position:relative}.search input{width:100%;background:#15141e;border:1px solid var(--line);border-radius:12px;padding:12px 15px 12px 42px;color:white;outline:none}.search input:focus{border-color:var(--violet);box-shadow:0 0 0 3px #8e5cff22}.search:before{content:"⌕";position:absolute;left:15px;top:5px;font-size:25px;color:var(--muted)}.topmeta{margin-left:auto;color:var(--muted);font-size:11px;letter-spacing:.12em}.layout{display:grid;grid-template-columns:255px minmax(0,1fr);max-width:1600px;margin:auto}.sidebar{padding:28px 17px 40px 24px;border-right:1px solid #ffffff10;min-height:calc(100vh - 72px)}.navlabel{color:#716a80;font-size:10px;letter-spacing:.2em;padding:14px 12px 7px}.navbtn{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:transparent;border:1px solid transparent;color:#b9b3c5;padding:11px 12px;border-radius:11px;cursor:pointer;margin:2px 0;transition:.2s}.navbtn .ico{width:22px;text-align:center;color:#a38bce;font-size:16px}.navbtn:hover{background:#ffffff08;color:white}.navbtn.active{background:linear-gradient(100deg,#8e5cff24,#d52b4b12);border-color:#8e5cff55;color:white;box-shadow:inset 2px 0 var(--violet)}.main{padding:34px clamp(18px,4vw,58px) 80px;min-width:0}.hero{position:relative;overflow:hidden;border:1px solid #6f4a8b55;border-radius:24px;padding:clamp(28px,5vw,58px);background:linear-gradient(115deg,#17121f 0%,#211526 48%,#101019 100%);min-height:270px}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #e34b6c33;border-radius:50%;width:310px;height:310px;right:5%;top:-90px;box-shadow:0 0 0 22px #8e5cff08,0 0 0 50px #d52b4b08}.hero:after{width:190px;height:190px;right:9%;top:-30px;border-color:#9c70ff55}.eyebrow{color:#e77b91;font-size:10px;letter-spacing:.28em;text-transform:uppercase}.hero h1{font-size:clamp(32px,5vw,58px);line-height:1.04;letter-spacing:-.04em;max-width:660px;margin:14px 0}.hero p{color:#c1b9cc;max-width:620px;margin:0 0 24px}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:1px solid #9a69ff88;background:#20182b;color:white;padding:11px 16px;border-radius:10px;cursor:pointer;transition:.2s}.btn.primary{background:linear-gradient(110deg,#8b39aa,#b3264d);border-color:#df6c92;box-shadow:0 5px 25px #b3264d30}.btn:hover{transform:translateY(-2px);filter:brightness(1.18)}.navbtn:active,.btn:active,.filter:active{transform:scale(.97)}.btn.square{width:44px;height:44px;padding:0;border-radius:12px;font-size:20px;position:relative;box-shadow:0 0 18px #d52b4b33}.btn.square{border-radius:8px;isolation:isolate}.btn.square:after{content:"";position:absolute;inset:-4px;border:1px solid #d52b4b66;border-radius:14px;filter:blur(3px);pointer-events:none}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:34px 0 16px}.sectionhead h2{margin:0;font-size:23px;letter-spacing:-.02em}.sectionhead p{margin:3px 0 0;color:var(--muted);font-size:13px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 30px}.stat,.card,.article{background:linear-gradient(145deg,#171620,#101018);border:1px solid var(--line);border-radius:var(--radius)}.stat{padding:17px}.stat b{font-size:25px;display:block}.stat span{color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{padding:18px;transition:.2s;position:relative;overflow:hidden}.card:hover{border-color:#8e5cff88;transform:translateY(-3px);box-shadow:0 12px 35px #0005}.cardtop{display:flex;align-items:center;gap:12px;margin-bottom:12px}.avatar{width:46px;height:46px;flex:none;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#40204e,#7c263f);border:1px solid #b65b8a88;color:#ffe0e8;font-weight:800;font-size:15px}.card h3{margin:0;font-size:16px}.card small{color:var(--muted)}.card p{color:#c1bbca;font-size:13px;margin:10px 0 14px}.tagrow{display:flex;gap:6px;flex-wrap:wrap}.tag{border:1px solid #65517c66;color:#c9b5ed;background:#8e5cff12;border-radius:30px;padding:3px 8px;font-size:10px}.openlink{border:0;background:none;color:#f28ba1;padding:0;cursor:pointer;font-size:12px;margin-top:13px}.openlink:hover{text-decoration:underline}.pagehead{margin:6px 0 24px}.pagehead .eyebrow{margin-bottom:8px}.pagehead h1{font-size:clamp(30px,4vw,44px);margin:0 0 8px;letter-spacing:-.04em}.pagehead p{color:var(--muted);max-width:760px;margin:0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.filter{border:1px solid var(--line);background:#12111a;color:#c7c0d0;padding:8px 12px;border-radius:9px;cursor:pointer;font-size:12px}.filter.active{background:#8e5cff24;border-color:#8e5cff;color:white}.detail{max-width:900px}.detail .back{margin-bottom:18px}.detail h1{font-size:clamp(32px,5vw,48px);margin:0 0 12px}.detail .lead{font-size:17px;color:#d0c9d8;max-width:760px}.detailgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}.info{padding:16px;background:#14131d;border:1px solid var(--line);border-radius:13px}.info b{display:block;color:#a98be9;font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}.info span{color:#e4deea}.article{padding:22px;margin:16px 0}.article h2{margin:0 0 10px;font-size:19px}.article p,.article li{color:#c8c1d0}.article ul{padding-left:20px}.notice{border-left:3px solid var(--gold);background:#e4bd7210;padding:13px 16px;color:#d7c9a9;border-radius:0 10px 10px 0;font-size:12px;margin:20px 0}.empty{padding:40px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px}.footer{border-top:1px solid #ffffff12;margin-top:55px;padding:22px 0;color:#817a8d;font-size:11px}.footer a{color:#b69be9}.mobilemenu{display:none}.hide{display:none!important}
+@media(max-width:950px){.layout{grid-template-columns:210px minmax(0,1fr)}.sidebar{padding:22px 10px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topmeta{display:none}}
+@media(max-width:680px){.topbar{height:auto;min-height:64px;padding:10px 14px;gap:10px;flex-wrap:wrap}.brand{min-width:0;flex:1}.brand small{font-size:9px}.search{order:3;flex-basis:100%;max-width:none}.layout{display:block}.sidebar{display:none;position:fixed;z-index:30;top:112px;bottom:0;left:0;width:min(82vw,300px);overflow:auto;background:#0d0c14;border-right:1px solid var(--line);box-shadow:20px 0 50px #0009}.sidebar.show{display:block}.mobilemenu{display:inline-grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);background:#171520;color:white;border-radius:10px}.main{padding:20px 14px 60px}.hero{min-height:300px;padding:27px 22px}.hero:before{right:-170px;top:10px}.hero:after{right:-110px;top:60px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}.detailgrid{grid-template-columns:1fr}}
+</style>
+
+<style id="cursed-era-polish">
+@keyframes cursedPulse{0%,100%{box-shadow:0 0 12px #8e5cff25,0 0 28px #d52b4b12;filter:saturate(1)}50%{box-shadow:0 0 24px #8e5cff55,0 0 44px #d52b4b28;filter:saturate(1.25)}}
+@keyframes sigilDrift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(3deg)}}
+@keyframes emberGlow{0%,100%{opacity:.35}50%{opacity:.9}}
+.hero{isolation:isolate}
+.hero:before{animation:sigilDrift 10s ease-in-out infinite}
+.hero:after{animation:cursedPulse 5s ease-in-out infinite}
+.sigil{animation:cursedPulse 4s ease-in-out infinite}
+.btn,.navbtn,.filter{transition:transform .18s ease,background .22s ease,border-color .22s ease,box-shadow .22s ease}
+.btn.square:before{content:"";position:absolute;inset:-2px;border-radius:14px;background:conic-gradient(from 0deg,transparent,#a56cff,#ed476b,transparent);opacity:.28;filter:blur(7px);animation:emberGlow 2.8s ease-in-out infinite;pointer-events:none}
+.card{background-image:radial-gradient(ellipse at 100% 0%,#8e5cff0b,transparent 58%),linear-gradient(145deg,#171620,#101018)}
+.avatar{box-shadow:inset 0 0 18px #e65d8b22,0 0 16px #8e5cff15}
+.navbtn:focus-visible,.btn:focus-visible,.openlink:focus-visible,.filter:focus-visible{outline:2px solid #b99aff;outline-offset:3px}
+.wiki-footer{max-width:1600px;margin:0 auto;padding:24px clamp(18px,4vw,58px) 36px;border-top:1px solid #ffffff12;color:#8f899b;font-size:11px;line-height:1.7}
+.wiki-footer strong{color:#c8b7e7;letter-spacing:.12em}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+<meta name="application-name" content="The Cursed Era Wiki">
+<meta name="color-scheme" content="dark">
+</head>
+<body><div class="shell">
+<header class="topbar"><button class="mobilemenu" id="menuToggle" aria-label="Apri menu">☰</button><a class="brand" href="#" data-page="home"><span class="sigil">呪</span><span><strong>JUJUTSU KAISEN</strong><small>ARCHIVIO OCCULTO · WIKI ITALIANA</small></span></a><div class="search"><input id="searchInput" type="search" placeholder="Cerca personaggi, tecniche, domini…" autocomplete="off" aria-label="Cerca nell'archivio"></div><div class="topmeta">ARCHIVIO ENCICLOPEDICO</div></header>
+<div class="layout"><aside class="sidebar" id="sidebar">
+<div class="navlabel">ARCHIVIO</div>
+<button class="navbtn active" data-page="home"><span class="ico">⌂</span>Panoramica</button>
+<button class="navbtn" data-page="personaggi"><span class="ico">◈</span>Personaggi</button>
+<button class="navbtn" data-page="tecniche"><span class="ico">✧</span>Tecniche maledette</button>
+<button class="navbtn" data-page="domini"><span class="ico">◎</span>Espansioni del dominio</button>
+<button class="navbtn" data-page="energia"><span class="ico">◉</span>Energia e jujutsu</button>
+<button class="navbtn" data-page="maledizioni"><span class="ico">♆</span>Maledizioni e spiriti</button>
+<button class="navbtn" data-page="clan"><span class="ico">⌘</span>Clan e lignaggi</button>
+<button class="navbtn" data-page="armi"><span class="ico">⚔</span>Armi e strumenti</button>
+<button class="navbtn" data-page="gradi"><span class="ico">▥</span>Gradi e gerarchie</button>
+<div class="navlabel">GUIDA</div>
+<button class="navbtn" data-page="concetti"><span class="ico">✥</span>Concetti fondamentali</button>
+<button class="navbtn" data-page="fonti"><span class="ico">▤</span>Fonti e criteri</button>
+</aside><main class="main" id="content"></main></div></div><footer class="wiki-footer"><strong>THE CURSED ERA · WIKI ITALIANA</strong><br>Enciclopedia fan-made non ufficiale. Personaggi, nomi e marchi appartengono ai rispettivi titolari. Le schede sono riassunti originali e possono essere progressivamente aggiornate e corrette.</footer>
+<script>
+const people=[
+["Yuji Itadori","Protagonista","Studente del primo anno al liceo tecnico di Tokyo. Possiede capacità fisiche eccezionali e diventa il ricettacolo di Ryomen Sukuna dopo aver ingerito un dito maledetto.","La sua storia ruota attorno al valore della vita, alla responsabilità e al desiderio di dare agli altri una morte dignitosa.","Ricettacolo di Sukuna","Combattimento ravvicinato; manipolazione dell'energia maledetta; tecniche sviluppate nel corso della storia."],
+["Megumi Fushiguro","Stregone · grado 2","Studente del primo anno e utilizzatore della Tecnica delle Dieci Ombre, ereditata dal clan Zen’in.","Pragmatico e riservato, sceglie di proteggere le persone che ritiene meritevoli.","Clan Zen’in","Tecnica delle Dieci Ombre; evocazione degli shikigami; Dominio: Giardino delle Ombre Chimere."],
+["Nobara Kugisaki","Stregone · grado 3","Studentessa del primo anno di Tokyo. Combatte con martello, chiodi e una tecnica che collega bersaglio e risonanza.","Determinata e orgogliosa della propria identità, non accetta che gli altri decidano chi debba essere.","Liceo tecnico di Tokyo","Tecnica della bambola di paglia; Risonanza; Hairpin."],
+["Satoru Gojo","Stregone · grado speciale","Docente di Tokyo e membro del clan Gojo. È erede dei Sei Occhi e della Tecnica dell'Illimitato.","Ironico e provocatorio, vuole riformare il mondo degli stregoni formando una nuova generazione.","Clan Gojo","Illimitato; Sei Occhi; Infinito; Blu; Rosso; Viola; Vuoto Incommensurabile."],
+["Ryomen Sukuna","Re delle Maledizioni","Antico stregone conosciuto come il Re delle Maledizioni. La sua presenza è legata ai venti dita conservati come oggetti maledetti.","Spietato, egoista e dominato dalla propria volontà. La sua storia è legata all'era Heian.","Antico stregone","Tecnica di taglio; Fuoco; Santuario Malevolo; enorme riserva e controllo dell'energia maledetta."],
+["Yuta Okkotsu","Stregone · grado speciale","Protagonista di Jujutsu Kaisen 0 e studente del secondo anno a Tokyo. In passato era legato alla maledizione di Rika.","Gentile e inizialmente insicuro, diventa uno stregone estremamente potente.","Liceo tecnico di Tokyo","Manifestazione di Rika; copia di tecniche in condizioni specifiche; enorme energia maledetta."],
+["Maki Zen’in","Stregone · grado 4 (iniziale)","Membro del clan Zen’in nata con una quantità estremamente ridotta di energia maledetta. Si affida ad abilità fisiche e strumenti maledetti.","Rifiuta le aspettative oppressive del clan e vuole dimostrare il proprio valore.","Clan Zen’in","Restrizione celeste; maestria con strumenti maledetti; capacità fisiche eccezionali."],
+["Toge Inumaki","Stregone · grado semi-1","Studente del secondo anno. Discende da una famiglia che tramanda la tecnica del Discorso Maledetto.","Riservato e attento agli altri; limita il linguaggio quotidiano per evitare attivazioni involontarie.","Famiglia Inumaki","Discorso Maledetto: le parole pronunciate possono imporre ordini al bersaglio."],
+["Panda","Cadavere maledetto mutante","Studente del secondo anno, creato dal preside Masamichi Yaga. Non è un panda ordinario.","Socievole e ironico, possiede nuclei distinti che determinano diverse modalità corporee.","Creatura di Yaga","Corpo mutante; nuclei; modalità Gorilla e altre configurazioni."],
+["Kento Nanami","Stregone · grado 1","Ex impiegato d'ufficio tornato al mondo del jujutsu. È un mentore pragmatico per Yuji.","Serio, metodico e critico verso lo sfruttamento dei giovani stregoni.","Liceo tecnico di Tokyo","Tecnica del Rapporto 7:3; straordinaria efficienza nel combattimento."],
+["Aoi Todo","Stregone · grado 1","Studente del terzo anno di Kyoto, noto per la forza fisica e il carattere eccentrico.","Diretto e passionale; valuta le persone anche attraverso gusti e personalità.","Liceo tecnico di Kyoto","Boogie Woogie: scambia le posizioni di bersagli dotati di energia maledetta tramite un battito di mani."],
+["Suguru Geto","Stregone · grado speciale","Ex studente di Tokyo e amico di Gojo. La sua ideologia cambia radicalmente dopo esperienze traumatiche.","Sviluppa una visione estremista che lo porta a contrapporsi ai non-stregoni.","Ex clan/stregone indipendente","Manipolazione degli Spiriti Maledetti: assorbe e controlla spiriti maledetti."],
+["Kenjaku","Antagonista","Antico stregone che trasferisce il proprio cervello in altri corpi, assumendone identità e capacità compatibili.","Pianificatore di lunghissimo periodo, sperimenta sull'evoluzione dell'energia maledetta.","Antico stregone","Trasferimento tra corpi; accesso alle tecniche del corpo ospite; manipolazione degli spiriti in un corpo compatibile."],
+["Toji Fushiguro","Assassino dello stregone","Uomo nato con una Restrizione Celeste che azzera la sua energia maledetta in cambio di capacità fisiche sovrumane.","Pragmatico e spietato, è noto come assassino di stregoni.","Famiglia Zen’in (origine)","Restrizione Celeste; sensi e fisico sovrumani; arsenale di strumenti maledetti."],
+["Choso","Incarnazione dei Dipinti della Morte","Uno dei fratelli nati dai Dipinti della Morte. Inizialmente combatte contro Yuji, poi il legame familiare diventa centrale.","Protettivo verso i fratelli e guidato da un forte senso di appartenenza.","Dipinti della Morte","Manipolazione del Sangue; tecniche derivate dal controllo del sangue."],
+["Yuki Tsukumo","Stregone · grado speciale","Una delle poche stregone di grado speciale. Indaga sulle cause della nascita degli spiriti maledetti.","Indipendente e critica verso il sistema tradizionale del jujutsu.","Stregone indipendente","Tecnica della Massa Stellare; shikigami Garuda."],
+["Kinji Hakari","Stregone · terzo anno","Studente sospeso di Tokyo, gestisce combattimenti clandestini e scommesse.","Ama l'adrenalina e la febbre dell'incertezza.","Liceo tecnico di Tokyo","Tecnica legata al pachinko; Dominio: Idle Death Gamble."],
+["Hiromi Higuruma","Stregone risvegliato","Avvocato che risveglia capacità da stregone durante il Gioco di Eliminazione.","Guidato dal senso di giustizia, affronta il conflitto tra legge e morale.","Gioco di Eliminazione","Manipolazione della sentenza; Dominio: Sentenza Mortale; Spada del Boia."],
+["Hajime Kashimo","Stregone reincarnato","Stregone di un'epoca passata reincarnato nel Gioco di Eliminazione per affrontare avversari potenti.","Cerca un combattimento degno della propria forza.","Gioco di Eliminazione","Energia maledetta con proprietà elettriche; tecnica innata a uso singolo."],
+["Mahito","Spirito maledetto · speciale","Spirito nato dall'odio e dalla paura degli esseri umani verso gli altri esseri umani.","Curioso e crudele, considera l'anima il vero fondamento della forma corporea.","Spiriti maledetti","Trasfigurazione Oziosa: altera la forma dell'anima e quindi del corpo."],
+["Jogo","Spirito maledetto · speciale","Spirito nato dalla paura legata alla terra e alle calamità vulcaniche.","Arrogante e convinto della superiorità degli spiriti maledetti.","Alleanza degli spiriti","Tecniche di fuoco, magma e calore; Dominio: Bara della Montagna di Ferro."],
+["Hanami","Spirito maledetto · speciale","Spirito nato dalla paura delle foreste e della natura.","Considera l'umanità una minaccia per il pianeta.","Alleanza degli spiriti","Manipolazione della vegetazione e dell'energia naturale."],
+["Dagon","Spirito maledetto · speciale","Spirito legato alla paura del mare, inizialmente in forma embrionale.","Legato agli altri spiriti del gruppo.","Alleanza degli spiriti","Shikigami acquatici; Dominio: Orizzonte del Captivante Skandha."],
+["Masamichi Yaga","Stregone · grado 1","Preside del liceo tecnico di Tokyo e creatore di cadaveri maledetti autonomi.","Figura paterna e insegnante, responsabile della formazione di Panda.","Liceo tecnico di Tokyo","Creazione di cadaveri maledetti tramite nuclei e energia maledetta."],
+["Mai Zen’in","Stregone · grado 3","Studentessa di Kyoto e sorella gemella di Maki.","Ferita dal sistema del clan e dal rapporto complesso con la sorella.","Clan Zen’in","Costruzione: crea materia usando energia maledetta, con un costo elevato."],
+["Noritoshi Kamo","Stregone · grado 1","Studente di Kyoto legato al clan Kamo e alla tecnica ereditaria del sangue.","Responsabile e condizionato dalle aspettative familiari.","Clan Kamo","Manipolazione del Sangue."],
+["Mei Mei","Stregone · grado 1","Stregone indipendente che considera il jujutsu anche una professione remunerata.","Pragmatica e interessata al profitto.","Indipendente","Manipolazione dei Corvi; attacco Bird Strike."],
+["Utahime Iori","Stregone","Docente del liceo tecnico di Kyoto e stregone di supporto.","Seria e responsabile, spesso in contrasto con Gojo.","Liceo tecnico di Kyoto","Tecnica di supporto che amplifica l'energia maledetta degli alleati."],
+["Kasumi Miwa","Stregone · grado 3","Studentessa di Kyoto, spadaccina che combatte con tecniche di Nuovo Stile Ombra.","Modesta e motivata dal desiderio di aiutare la propria famiglia.","Liceo tecnico di Kyoto","Dominio Semplice; tecnica di estrazione della spada."]
+];
+const techniques=[
+["Illimitato","Clan Gojo · innata/ereditaria","Manipola lo spazio attraverso il controllo dell'infinito. La tecnica richiede un controllo estremamente raffinato.","Infinito, Blu, Rosso, Viola e applicazioni avanzate."],
+["Tecnica delle Dieci Ombre","Clan Zen’in · ereditaria","Permette di evocare e controllare shikigami attraverso le ombre. La perdita di uno shikigami può trasferirne la potenza secondo le regole della tecnica.","Divine Dogs, Nue, Grande Serpente, Rospo, Max Elephant, Mahoraga e altri."],
+["Manipolazione del Sangue","Clan Kamo / Dipinti della Morte","Controlla il sangue dell'utilizzatore e può modificarne forma, densità e traiettoria.","Piercing Blood, Flowing Red Scale e applicazioni correlate."],
+["Discorso Maledetto","Famiglia Inumaki","Carica le parole di energia maledetta per imporre ordini. Ordini più gravosi o bersagli resistenti aumentano il contraccolpo.","Comandi vocali; rischio di danni alla gola e al corpo."],
+["Tecnica della Bambola di Paglia","Nobara Kugisaki","Usa un legame tra bersaglio, effigie e chiodi per trasmettere danni.","Risonanza e Hairpin."],
+["Trasfigurazione Oziosa","Mahito","Modifica la forma dell'anima, alterando di conseguenza il corpo. La difesa dipende dalla capacità di proteggere la propria anima.","Trasfigurazione, manipolazione del corpo e creazione di esseri trasfigurati."],
+["Manipolazione degli Spiriti Maledetti","Suguru Geto / Kenjaku nel corpo di Geto","Consente di assorbire e comandare spiriti maledetti sottomessi.","Orbe di spirito maledetto; Uzumaki."],
+["Boogie Woogie","Aoi Todo","Scambia le posizioni di bersagli con energia maledetta attraverso un battito di mani; l'applicazione dipende dalle condizioni della tecnica.","Scambi tattici, finte e combinazioni."],
+["Tecnica del Rapporto 7:3","Kento Nanami","Individua un rapporto sette a tre sul bersaglio e crea un punto debole forzato.","Applicazione precisa su bersagli e superfici."],
+["Costruzione","Mai Zen’in","Crea materia dal nulla usando energia maledetta; il costo energetico limita quantità e frequenza.","Creazione di proiettili e oggetti."],
+["Massa Stellare","Yuki Tsukumo","Aggiunge massa virtuale all'utilizzatrice e a Garuda, aumentando la potenza senza modificare normalmente il movimento percepito entro i limiti mostrati.","Combattimento ravvicinato e Garuda."],
+["Tecnica di Rika","Yuta Okkotsu","Yuta può manifestare Rika come riserva e supporto; la copia di tecniche avviene secondo condizioni e limiti specifici.","Supporto, deposito e accesso a tecniche copiate."],
+["Tecnica di Hakari","Kinji Hakari","Sistema basato su una macchina pachinko e su probabilità/risultati del gioco, integrato nel suo dominio.","Idle Death Gamble e modalità jackpot."],
+["Tecnica di Higuruma","Hiromi Higuruma","Evoca un tribunale tramite il dominio innato; la sentenza può confiscare capacità o imporre conseguenze secondo il processo.","Judgeman, Confisca e Spada del Boia."],
+["Tecnica di Takaba","Fumihiko Takaba","La tecnica rende reali situazioni che l'utilizzatore ritiene sinceramente comiche, con potenzialità eccezionali e funzionamento peculiare.","Commedia e alterazione degli esiti."],
+["Tecnica di Angel","Hana Kurusu / Angel","Estingue o annulla tecniche maledette, barriere e oggetti legati al jujutsu secondo le condizioni della tecnica.","Jacob's Ladder."],
+["Tecnica di Kirara","Kirara Hoshi","Assegna una sequenza basata sulla Croce del Sud a persone o oggetti, influenzandone l'avvicinamento.","Love Rendezvous."],
+["Tecnica di Uro","Takako Uro","Tratta il cielo come una superficie manipolabile, alterando traiettorie e percezione dello spazio.","Manipolazione della superficie del cielo."],
+["Tecnica di Kashimo","Hajime Kashimo","La sua energia maledetta possiede proprietà elettriche; la tecnica innata concentra il potenziale in una forma specifica e limitata.","Scariche e manifestazione della tecnica."],
+["Tecnica di Sukuna","Ryomen Sukuna","La tecnica comprende attacchi di taglio e ulteriori applicazioni rivelate progressivamente nella storia.","Dismantle, Cleave e tecnica del fuoco."]
+];
+const domains=[
+["Vuoto Incommensurabile","Satoru Gojo","Sovraccarica il bersaglio con una quantità virtualmente infinita di informazioni, paralizzandone la capacità di agire.","Sure-hit informativo; dominio ad altissima raffinatezza."],
+["Santuario Malevolo","Ryomen Sukuna","Dominio aperto che manifesta un santuario e colpisce l'area circostante con fendenti, senza chiudere il bersaglio in una barriera tradizionale.","Dismantle e Cleave; raggio e condizioni dipendono dall'esecuzione."],
+["Giardino delle Ombre Chimere","Megumi Fushiguro","Espande le ombre e moltiplica le possibilità di evocazione e movimento. La versione mostrata è incompleta.","Ambiente d'ombra e uso potenziato della Tecnica delle Dieci Ombre."],
+["Autentico Amore Reciproco","Yuta Okkotsu","Dominio che materializza un campo di katana contenenti tecniche copiate, con una tecnica selezionata come effetto garantito.","Tecnica copiata selezionata e katana distribuite nel dominio."],
+["Bara della Montagna di Ferro","Jogo","Dominio vulcanico che riproduce un ambiente di calore estremo.","Ambiente incandescente e attacchi vulcanici."],
+["Orizzonte del Captivante Skandha","Dagon","Dominio marino che permette agli shikigami di attaccare i bersagli con grande pressione.","Attacchi degli shikigami acquatici."],
+["Sentenza Mortale","Hiromi Higuruma","Dominio giudiziario che impone un processo regolato da Judgeman; le conseguenze dipendono dalla sentenza.","Processo, Confisca e possibili pene."],
+["Idle Death Gamble","Kinji Hakari","Dominio a tema pachinko che simula un gioco; il jackpot concede un periodo di energia maledetta praticamente illimitata e rigenerazione automatica.","Regole del gioco, jackpot e periodo di rigenerazione."],
+["Self-Embodiment of Perfection","Mahito","Dominio che porta il contatto con l'anima direttamente all'interno dell'effetto garantito.","Trasfigurazione dell'anima tramite sure-hit."],
+["Horizon of the Captivating Skandha","Dagon","Dominio acquatico di Dagon, popolato da shikigami che colpiscono i bersagli.","Shikigami e pressione continua."]
+];
+const curses=[
+["Mahito","Grado speciale","Paura e odio degli esseri umani verso gli esseri umani","Trasfigurazione Oziosa"],
+["Jogo","Grado speciale","Paura della terra e delle calamità vulcaniche","Fuoco, magma e calore"],
+["Hanami","Grado speciale","Paura delle foreste e della natura","Vegetazione e manipolazione ambientale"],
+["Dagon","Grado speciale","Paura del mare","Shikigami acquatici"],
+["Rika","Grado speciale (vendicativa, storia iniziale)","Maledizione legata a Rika Orimoto e Yuta","Manifestazione e potere enorme"],
+["Kurourushi","Grado speciale","Spirito maledetto simile a uno scarafaggio","Sciame e strumenti/attacchi biologici"],
+["Finger Bearer","Grado speciale","Maledizione potenziata da un dito di Sukuna","Energia maledetta grezza"],
+["Ganesha","Grado speciale","Spirito evocato e controllato da Kenjaku","Rimozione di ostacoli / concetto di impedimento"]
+];
+const clans=[
+["Gojo","Uno dei tre grandi clan. La famiglia è associata alla tecnica Illimitato e, in rare occasioni, ai Sei Occhi.","Satoru Gojo","Illimitato; Sei Occhi (tratto oculare raro, non una tecnica maledetta)."],
+["Zen’in","Uno dei tre grandi clan, con una forte tradizione di tecniche ereditarie e strumenti maledetti. Il clan è segnato da gerarchie e discriminazioni interne.","Maki, Mai, Naobito, Naoya, Toji (nato nel clan), Megumi (discendenza).","Tecnica delle Dieci Ombre; Proiezione; altre tecniche e capacità familiari."],
+["Kamo","Uno dei tre grandi clan, storicamente associato alla Manipolazione del Sangue.","Noritoshi Kamo; il nome storico è legato anche a Kenjaku.","Manipolazione del Sangue."]
+];
+const weapons=[
+["Katana","Arma tradizionale; può essere un semplice strumento o uno strumento maledetto se dotata di proprietà specifiche.","Uso ravvicinato e precisione."],
+["Nube Giocosa","Strumento maledetto speciale privo di una tecnica intrinseca, la cui efficacia dipende dalla forza fisica di chi lo impugna.","Colpi fisici potenziati."],
+["Lancia Invertita del Cielo","Strumento maledetto speciale capace di annullare tecniche maledette al contatto, secondo le condizioni mostrate.","Interruzione/annullamento di tecniche."],
+["Katana dell'Anima Divisa","Strumento maledetto che colpisce l'anima e può superare la normale resistenza del corpo in determinate condizioni.","Danni diretti all'anima."],
+["Corda Nera","Strumento maledetto che disturba e interrompe gli effetti delle tecniche maledette.","Interferenza con le tecniche."],
+["Catena delle Mille Miglia","Strumento la cui lunghezza può estendersi a condizione che un'estremità resti nascosta.","Portata variabile e attacchi a distanza."],
+["Spada del Boia","Arma prodotta dalla tecnica di Higuruma dopo una sentenza capitale; un colpo è letale per il condannato.","Esecuzione del bersaglio condannato."]
+];
+const concepts=[
+["Energia maledetta","Energia generata da emozioni negative. Gli esseri umani la disperdono in misura diversa; gli stregoni imparano a controllarla e a usarla."],
+["Tecnica maledetta","Capacità soprannaturale alimentata dall'energia maledetta. Molte tecniche sono innate, altre ereditarie o legate a condizioni particolari."],
+["Tecnica inversa","Processo che combina energia maledetta per produrre energia positiva. Può essere usata per curare, ma è complessa e non tutti gli stregoni la padroneggiano."],
+["Black Flash","Fenomeno che si verifica quando l'energia maledetta colpisce entro un intervallo temporale estremamente ridotto rispetto all'impatto fisico. Aumenta drasticamente la potenza."],
+["Voto vincolante","Patto che impone condizioni e restrizioni in cambio di un vantaggio. Può essere stipulato con sé stessi o con altri."],
+["Barriere","Tecniche che delimitano, nascondono o modificano uno spazio. Sono alla base di tende, domini e altre applicazioni."],
+["Espansione del dominio","Tecnica avanzata che materializza il dominio innato dell'utilizzatore tramite una barriera e, normalmente, un effetto garantito."],
+["Dominio semplice","Tecnica anti-dominio che crea uno spazio protettivo e contrasta l'effetto garantito di un dominio."],
+["Hollow Wicker Basket","Antica tecnica anti-dominio che neutralizza o contrasta l'effetto garantito all'interno di un dominio."],
+["Amplificazione del dominio","Tecnica che avvolge l'utilizzatore in un dominio vuoto, consentendo di neutralizzare o attenuare tecniche al contatto; limita l'uso simultaneo della propria tecnica innata."],
+["Restrizione Celeste","Condizione imposta alla nascita che sacrifica un aspetto, come l'energia maledetta, in cambio di un'altra caratteristica eccezionale."],
+["Shikigami","Entità evocate e controllate attraverso tecniche o metodi di jujutsu. Non sono necessariamente spiriti maledetti."]
+];
+const data={personaggi:people,tecniche,domini,maledizioni:curses,clan:clans,armi:weapons,concetti:concepts};
+const titles={home:"Panoramica",personaggi:"Personaggi",tecniche:"Tecniche maledette",domini:"Espansioni del dominio",energia:"Energia e jujutsu",maledizioni:"Maledizioni e spiriti",clan:"Clan e lignaggi",armi:"Armi e strumenti",gradi:"Gradi e gerarchie",concetti:"Concetti fondamentali",fonti:"Fonti e criteri"};
+let page="home",filter="Tutti",query="";
+const content=document.getElementById("content");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function card(item,type,i){let name=item[0],sub=item[1],desc=item[2]||"",tags=[sub].filter(Boolean);return `<article class="card"><div class="cardtop"><div class="avatar">${esc(name.split(/\s+/).map(x=>x[0]).slice(0,2).join(""))}</div><div><h3>${esc(name)}</h3><small>${esc(sub||"Voce enciclopedica")}</small></div></div><p>${esc(desc)}</p><div class="tagrow">${tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div><button class="openlink" data-detail="${type}" data-index="${i}">Apri scheda completa →</button></article>`}
+function pageHead(k,desc){return `<div class="pagehead"><div class="eyebrow">DATABASE · ${esc(titles[k]||k)}</div><h1>${esc(titles[k]||k)}</h1><p>${desc}</p></div>`}
+function renderHome(){content.innerHTML=`<section class="hero"><div class="eyebrow">ARCHIVIO ENCICLOPEDICO · JUJUTSU KAISEN</div><h1>Il mondo occulto<br>oltre il velo.</h1><p>Una guida in italiano a personaggi, tecniche maledette, domini, spiriti, clan e strumenti dell'universo creato da Gege Akutami. Esplora le schede, confronta le abilità e consulta le fonti.</p><div class="actions"><button class="btn primary" data-page="personaggi">Esplora i personaggi ↗</button><button class="btn" data-page="tecniche">Archivio tecniche</button></div></section><div class="stats"><div class="stat"><b> ${people.length}</b><span>Personaggi indicizzati</span></div><div class="stat"><b>${techniques.length}</b><span>Tecniche catalogate</span></div><div class="stat"><b>${domains.length-1}</b><span>Domini descritti</span></div><div class="stat"><b>${curses.length}</b><span>Spiriti e maledizioni</span></div></div><div class="sectionhead"><div><h2>Esplora l'archivio</h2><p>Sezioni principali della wiki</p></div></div><div class="grid">${[["personaggi","◈","Personaggi","Profili, affiliazioni, capacità e legami."],["tecniche","✧","Tecniche maledette","Tecniche innate, ereditarie e applicazioni."],["domini","◎","Espansioni del dominio","Barriere, effetti garantiti e contromisure."],["maledizioni","♆","Maledizioni e spiriti","Origini, classificazioni e abilità."],["clan","⌘","Clan e lignaggi","Le tre grandi famiglie e le tecniche ereditarie."],["armi","⚔","Armi e strumenti","Strumenti maledetti e loro proprietà."]].map(x=>`<article class="card"><div class="cardtop"><div class="avatar">${x[1]}</div><div><h3>${x[2]}</h3><small>Sezione enciclopedica</small></div></div><p>${x[3]}</p><button class="openlink" data-page="${x[0]}">Apri sezione →</button></article>`).join("")}</div><div class="notice">Attenzione agli spoiler: alcune schede contengono informazioni che arrivano agli archi più avanzati del manga. I contenuti sono organizzati per argomento; in una prossima revisione ogni voce potrà ricevere un livello spoiler dedicato.</div>`;}
+function renderList(k){let arr=data[k]||[],desc={personaggi:"Schede dei protagonisti, degli stregoni, degli antagonisti e delle entità principali.",tecniche:"Catalogo delle tecniche con funzionamento, applicazioni e limiti noti.",domini:"Schede delle espansioni del dominio e dei loro effetti caratteristici.",maledizioni:"Spiriti maledetti, origini tematiche e abilità documentate.",clan:"Le famiglie e i lignaggi che hanno segnato la storia del jujutsu.",armi:"Strumenti e armi maledette, con le proprietà note.",concetti:"Glossario dei sistemi, delle regole e delle tecniche fondamentali."}[k]||"";let filtered=arr.map((x,i)=>({x,i})).filter(o=>!query||o.x.join(" ").toLowerCase().includes(query.toLowerCase()));content.innerHTML=pageHead(k,desc)+`<div class="filters"><button class="filter active" data-filter="Tutti">Tutte le voci · ${filtered.length}</button><span class="filter" style="cursor:default">Ricerca globale nella barra superiore</span></div><div class="grid">${filtered.map(o=>card(o.x,k,o.i)).join("")||'<div class="empty">Nessun risultato. Prova un altro termine.</div>'}</div>`}
+function detail(k,i){let item=data[k][i];if(!item)return;let fields={personaggi:["Ruolo / classificazione","Descrizione","Storia e caratterizzazione","Affiliazione / origine","Tecniche e capacità"],tecniche:["Categoria / utilizzatore","Funzionamento","Applicazioni e varianti","Limiti e condizioni"],domini:["Utilizzatore","Struttura ed effetto","Effetto garantito / caratteristiche","Note"],maledizioni:["Classificazione","Origine tematica","Abilità note"],clan:["Descrizione","Membri / legami","Tecniche e tratti"],armi:["Descrizione","Proprietà / impiego"],concetti:["Definizione","Spiegazione"]}[k]||["Descrizione","Dettagli"];let vals=item.slice(1);content.innerHTML=`<div class="detail"><button class="btn back" data-page="${k}">← Torna a ${esc(titles[k])}</button><div class="eyebrow">SCHEDA ENCICLOPEDICA · ${esc(titles[k])}</div><h1>${esc(item[0])}</h1><p class="lead">${esc(vals[1]||vals[0]||"Voce dell'archivio.")}</p><div class="detailgrid">${vals.map((v,j)=>`<div class="info"><b>${esc(fields[j]||"Informazioni")}</b><span>${esc(v)}</span></div>`).join("")}</div><div class="article"><h2>Nota editoriale</h2><p>Questa scheda riassume le informazioni note nell'opera. I dettagli possono variare tra anime, manga e materiali supplementari: quando una distinzione è rilevante, la wiki deve indicare l'arco o la fonte di riferimento invece di presentare interpretazioni come fatti certi.</p></div></div>`}
+function renderEnergy(){content.innerHTML=pageHead("energia","Le regole che governano l'energia maledetta, le barriere e le tecniche avanzate.")+`<div class="grid">${concepts.map((x,i)=>card(x,"concetti",i)).join("")}</div>`}
+function renderGrades(){content.innerHTML=pageHead("gradi","Il sistema di classificazione misura il livello operativo di stregoni e spiriti maledetti. Le categorie non sono una semplice scala numerica: il grado speciale rappresenta una condizione eccezionale.")+`<div class="grid">${[["Grado 4","Livello base","Stregoni o spiriti con capacità limitate rispetto agli standard del jujutsu."],["Grado 3","Livello intermedio","Una categoria superiore al grado 4, assegnata in base alle capacità e alla valutazione ufficiale."],["Grado 2","Livello operativo","Stregoni in grado di affrontare minacce di grado corrispondente secondo le valutazioni del sistema."],["Semi-grado 1","Promozione intermedia","Categoria di transizione verso il grado 1, con valutazione e raccomandazioni."],["Grado 1","Alto livello","Grado professionale elevato, associato a stregoni esperti e missioni pericolose."],["Grado speciale","Eccezione al sistema","Categoria riservata a individui o spiriti con potenziale fuori scala e non facilmente misurabile."]].map((x,i)=>card(x,"gradi",i)).join("")}</div><div class="article"><h2>Distinzione importante</h2><p>Le classificazioni degli stregoni e quelle degli spiriti maledetti sono correlate, ma non vanno confuse. Esistono anche qualifiche come “semi-grado 1” e “grado speciale 1” in contesti specifici: non sono sinonimi del grado speciale.</p></div>`}
+function renderSources(){content.innerHTML=pageHead("fonti","La wiki è un progetto fan-made e non è affiliata ai titolari dei diritti. Le descrizioni sono riassunti originali, non trascrizioni dell'opera.")+`<div class="article"><h2>Fonti di riferimento</h2><ul><li><a href="https://jujutsukaisen.jp/en/character/" target="_blank" rel="noopener">Sito ufficiale anime · Personaggi</a> — profili e informazioni promozionali ufficiali.</li><li><a href="https://www.viz.com/manga-books/book/jujutsu-kaisen-the-official-character-guide/product/7824" target="_blank" rel="noopener">VIZ · Jujutsu Kaisen: The Official Character Guide</a> — guida ufficiale ai personaggi.</li><li><a href="https://www.viz.com/jujutsu-kaisen" target="_blank" rel="noopener">VIZ · Sito ufficiale della serie</a> — presentazione editoriale e informazioni sul manga.</li></ul></div><div class="article"><h2>Metodo editoriale</h2><ul><li>Distinguere i fatti espliciti da interpretazioni e teorie dei fan.</li><li>Segnalare quando un'informazione è anime-only, manga-only o proviene da materiale supplementare.</li><li>Non inventare genealogie, limiti o abilità per completare una scheda.</li><li>Usare immagini originali o con licenza compatibile. Le immagini trovate su Google non sono automaticamente libere da copyright.</li><li>Non riprodurre tavole, pagine del manga, fotogrammi o illustrazioni ufficiali senza autorizzazione.</li></ul></div><div class="notice">Marchi, personaggi e ambientazione appartengono ai rispettivi titolari. Questo archivio è un progetto non ufficiale realizzato a fini informativi e di fan reference.</div>`}
+function render(){document.querySelectorAll(".navbtn").forEach(b=>b.classList.toggle("active",b.dataset.page===page));if(page==="home")renderHome();else if(page==="energia")renderEnergy();else if(page==="gradi")renderGrades();else if(page==="fonti")renderSources();else renderList(page);window.scrollTo({top:0,behavior:"smooth"});}
+document.addEventListener("click",e=>{let p=e.target.closest("[data-page]");if(p){page=p.dataset.page;query="";document.getElementById("searchInput").value="";document.getElementById("sidebar").classList.remove("show");render();return}let d=e.target.closest("[data-detail]");if(d){detail(d.dataset.detail,Number(d.dataset.index));window.scrollTo({top:0,behavior:"smooth"});}});
+function renderSearch(){
+ const q=query.toLowerCase();
+ const groups=Object.entries(data).map(([k,arr])=>({k,items:arr.map((x,i)=>({x,i})).filter(o=>o.x.join(" ").toLowerCase().includes(q))})).filter(g=>g.items.length);
+ content.innerHTML=pageHead("personaggi","Risultati trovati in tutte le sezioni dell'archivio per: "+query)+groups.map(g=>'<div class="sectionhead"><div><h2>'+esc(titles[g.k]||g.k)+'</h2><p>'+g.items.length+' voci</p></div></div><div class="grid">'+g.items.map(o=>card(o.x,g.k,o.i)).join("")+'</div>').join("")||'<div class="empty">Nessun risultato. Prova un altro termine.</div>';
+}
+document.getElementById("searchInput").addEventListener("input",e=>{query=e.target.value.trim();if(query)renderSearch();else render();});
+document.getElementById("menuToggle").addEventListener("click",()=>document.getElementById("sidebar").classList.toggle("show"));
+render();
+</script>
+<script>
+/* THE CURSED ERA — ampliamento enciclopedico e protezione spoiler */
+const morePeople = [
+["Shoko Ieiri","Medico · supporto","Medico della scuola di Tokyo e una delle poche persone capaci di usare la tecnica maledetta inversa per curare altri.","Riservata, pragmatica e sarcastica; compagna di gioventù di Gojo e Geto.","Liceo tecnico di Tokyo","Tecnica maledetta inversa applicata alla guarigione.","Anime"],
+["Yoshinobu Gakuganji","Preside · Kyoto","Preside del liceo tecnico di Kyoto e rappresentante della corrente conservatrice.","Rigido e legato alle tradizioni istituzionali.","Liceo tecnico di Kyoto","Tecnica sonora basata sulla chitarra elettrica.","Anime"],
+["Kokichi Muta / Mechamaru","Stregone · Kyoto","Studente di Kyoto che combatte a distanza attraverso corpi meccanici controllati con la propria energia.","La sua condizione fisica influenza profondamente le sue scelte.","Liceo tecnico di Kyoto","Manipolazione di marionette meccaniche; portata eccezionale legata alla Restrizione Celeste.","Anime"],
+["Momo Nishimiya","Stregone · Kyoto","Studentessa di Kyoto che utilizza una scopa come supporto per il volo.","Leale verso i compagni e critica verso le disparità subite dalle streghe.","Liceo tecnico di Kyoto","Manipolazione della scopa e controllo del movimento.","Anime"],
+["Arata Nitta","Stregone · Kyoto","Studente di Kyoto specializzato nel supporto sul campo.","Cauto e collaborativo.","Liceo tecnico di Kyoto","Tecnica che arresta temporaneamente il peggioramento delle ferite; non equivale a una guarigione completa.","Anime"],
+["Riko Amanai","Recipiente del Plasma Stellare","Ragazza destinata a fondersi con Tengen durante il periodo passato di Gojo e Geto.","Vivace e legata alla propria vita quotidiana.","Recipiente del Plasma Stellare","Il suo ruolo è legato al processo di fusione; non è una combattente jujutsu.","Anime"],
+["Misato Kuroi","Assistente","Assistente e figura protettiva di Riko Amanai.","Premurosa e determinata a proteggere Riko.","Associata a Riko Amanai","Competenze pratiche e difensive; nessuna tecnica innata confermata.","Anime"],
+["Junpei Yoshino","Studente","Studente coinvolto negli eventi legati a Mahito e Yuji.","Introverso, sensibile e segnato dal bullismo.","Scuola superiore","Utilizza uno shikigami simile a una medusa; non attribuire una tecnica innata non confermata.","Anime"],
+["Eso","Dipinto della Morte","Uno dei fratelli Dipinti della Morte, risvegliato come incarnazione.","Legato a Kechizu e Choso da un forte senso familiare.","Dipinti della Morte","Tecniche legate al sangue e al veleno in combinazione con Kechizu.","Anime"],
+["Kechizu","Dipinto della Morte","Uno dei fratelli Dipinti della Morte, incarnazione con un corpo non umano.","Segue il fratello Eso.","Dipinti della Morte","Attacchi basati su sangue e corrosione.","Anime"],
+["Smallpox Deity","Spirito maledetto · speciale","Spirito maledetto incontrato durante l'incidente di Shibuya.","Attacca attraverso una tecnica con condizioni rituali specifiche.","Spiriti maledetti","Tecnica con bara, lapide e conto alla rovescia.","Spoiler anime"],
+["Tengen","Entità immortale","Entità che mantiene le barriere fondamentali del mondo del jujutsu e attraversa cicli di evoluzione.","La sua natura e il suo ruolo cambiano nel corso della storia.","Barriere del Giappone","Tecniche di barriera estremamente avanzate; non è un normale stregone da combattimento.","Spoiler manga"],
+["Uraume","Stregone dell'era Heian","Alleato di Sukuna proveniente da un'epoca antica.","Devoto a Sukuna e freddo nei confronti degli avversari.","Alleato di Sukuna","Tecniche basate sul ghiaccio.","Spoiler manga"],
+["Yorozu","Stregone reincarnato","Stregone dell'era Heian reincarnato nel Gioco di Eliminazione.","Ossessionata dal proprio ideale d'amore e dal confronto con Sukuna.","Gioco di Eliminazione","Tecnica della Costruzione con applicazioni avanzate.","Spoiler manga"],
+["Fumihiko Takaba","Stregone risvegliato","Comico coinvolto nel Gioco di Eliminazione, la cui tecnica ha un funzionamento eccezionale.","Eccentrico e guidato dal desiderio di far ridere.","Gioco di Eliminazione","Comico: rende possibile ciò che ritiene sinceramente divertente.","Spoiler manga"],
+["Hana Kurusu / Angel","Stregone reincarnato","Hana condivide il corpo con Angel, stregone di un'epoca passata.","Il rapporto tra ospite e reincarnato è centrale per le sue decisioni.","Gioco di Eliminazione","Estinzione delle tecniche maledette; Jacob's Ladder.","Spoiler manga"],
+["Takako Uro","Stregone reincarnato","Ex comandante di un reparto dell'epoca Heian, reincarnata nel Gioco di Eliminazione.","Porta con sé rancori legati alla propria vita precedente.","Gioco di Eliminazione","Manipolazione della superficie del cielo.","Spoiler manga"],
+["Ryu Ishigori","Stregone reincarnato","Stregone con un output di energia maledetta eccezionale.","Cerca un combattimento che soddisfi il proprio desiderio di pienezza.","Gioco di Eliminazione","Scarica di energia maledetta ad alto output.","Spoiler manga"],
+["Reggie Star","Stregone reincarnato","Partecipante al Gioco di Eliminazione che combatte sfruttando ricevute e contratti.","Calcolatore e strategico.","Gioco di Eliminazione","Contratto: materializza effetti corrispondenti a ciò che è riportato sulle ricevute.","Spoiler manga"],
+["Charles Bernard","Stregone risvegliato","Aspirante mangaka coinvolto nel Gioco di Eliminazione.","Appassionato di manga e frustrato dal mondo editoriale.","Gioco di Eliminazione","Tecnica che consente di vedere frammenti del futuro attraverso il manga sul suo bastone.","Spoiler manga"],
+["Hagane Daido","Partecipante al Gioco di Eliminazione","Spadaccino reincarnato, dotato di grande sensibilità nell'uso della katana.","Si esprime soprattutto attraverso il combattimento.","Gioco di Eliminazione","Abilità di spada eccezionali; nessuna tecnica innata specifica da attribuire senza conferma.","Spoiler manga"],
+["Rokujushi Miyo","Partecipante al Gioco di Eliminazione","Combattente reincarnato con una passione per il sumo.","Ricerca un confronto autentico e diretto.","Gioco di Eliminazione","Dominio semplice particolare e combattimento di sumo.","Spoiler manga"],
+["Dhruv Lakdawalla","Stregone reincarnato","Antico stregone reincarnato e partecipante al Gioco di Eliminazione.","Le informazioni personali sono limitate rispetto ad altri partecipanti.","Gioco di Eliminazione","Tecnica basata su shikigami e traiettorie territoriali.","Spoiler manga"],
+["Noritoshi Kamo (antenato)","Figura storica","Stregone storico associato a esperimenti e atrocità che hanno segnato la storia del jujutsu.","La sua vicenda è legata a una delle identità assunte da Kenjaku.","Clan Kamo","Non confondere il personaggio storico con lo studente omonimo.","Spoiler manga"]
+];
+const moreTechniques = [
+["Proiezione","Naobito e Naoya Zen’in","Tecnica ereditaria che divide un secondo in 24 fotogrammi e impone una sequenza di movimenti predefinita.","Movimento ad alta velocità e controllo del ritmo.","Infrangere la sequenza imposta comporta una penalità.","Anime e manga"],
+["Manipolazione dei Corvi","Mei Mei","Permette di controllare corvi e sfruttarli per osservazione e attacco.","Ricognizione e Bird Strike, che sacrifica un corvo per un attacco devastante.","Dipende dai corvi disponibili e dalle condizioni di impiego.","Anime"],
+["Manipolazione delle Marionette","Kokichi Muta","Controlla corpi meccanici a distanza grazie alla propria energia e alla portata eccezionale ottenuta dalla Restrizione Celeste.","Combattimento remoto, ricognizione e attacchi a distanza.","Distanza e struttura dei corpi controllati incidono sulle possibilità operative.","Anime"],
+["Tecnica dell'Imitazione","Yuta Okkotsu","Consente a Yuta di utilizzare tecniche di altri stregoni tramite Rika, secondo condizioni e limiti specifici.","Versatilità offensiva e difensiva.","Le condizioni di copia e la disponibilità di Rika sono vincoli essenziali.","Anime e manga"],
+["Tecnica di Estinzione","Angel","Annulla tecniche maledette, barriere e fenomeni basati sul jujutsu.","Neutralizzazione di tecniche e Jacob's Ladder.","Efficacia e condizioni dipendono dal fenomeno bersaglio.","Spoiler manga"],
+["Tecnica di Ghiaccio","Uraume","Manipola il ghiaccio per congelare bersagli e aree.","Congelamento, immobilizzazione e attacchi ad area.","Portata ed efficacia dipendono dall'output e dalle condizioni dello scontro.","Spoiler manga"],
+["Tecnica di Kirara — Love Rendezvous","Kirara Hoshi","Applica una sequenza basata sulle stelle della Croce del Sud che regola l'avvicinamento tra bersagli.","Controllo dello spazio e separazione degli avversari.","Richiede di comprendere e rispettare la sequenza assegnata.","Spoiler manga"],
+["Tecnica di Reggie — Contratto","Reggie Star","Materializza oggetti o effetti corrispondenti a ciò che è scritto sulle ricevute.","Evocazione di risorse e attacchi situazionali.","Dipende da ricevute valide e dall'interpretazione del contratto.","Spoiler manga"],
+["Manipolazione del Cielo","Takako Uro","Tratta la superficie del cielo come una superficie tangibile che può essere deformata.","Deviazione degli attacchi e distorsione dello spazio apparente.","Non equivale al controllo illimitato dello spazio.","Spoiler manga"],
+["Tecnica di Kashimo","Hajime Kashimo","Tecnica innata che converte il potenziale elettrico del suo corpo in una manifestazione specifica.","Attacchi elettrici e capacità fisiche eccezionali.","Uso limitato e conseguenze irreversibili secondo le condizioni rivelate nella storia.","Spoiler manga"],
+["Tecnica di Sukuna — Taglio","Ryomen Sukuna","Comprende fendenti distinti, tra cui Dismantle e Cleave, adattati al bersaglio e alle condizioni.","Attacchi a distanza e tagli calibrati sul bersaglio.","Condizioni ed evoluzioni sono rivelate progressivamente nel manga.","Anime e manga"],
+["Tecnica di Sukuna — Fiamma","Ryomen Sukuna","Applicazione legata al fuoco, distinta dai fendenti e mostrata in condizioni specifiche.","Attacco termico ad alta potenza.","Le condizioni complete non sono spiegate immediatamente nell'opera.","Spoiler manga"],
+["Tecnica del Santuario di Yuji","Yuji Itadori","Yuji manifesta una tecnica legata al Santuario, con applicazioni di taglio differenti da quelle di Sukuna.","Attacchi di taglio in combattimento ravvicinato.","La manifestazione e il controllo evolvono nel corso degli eventi.","Spoiler manga"],
+["Tecnica di Charles — G Warstaff","Charles Bernard","Il contatto con il bersaglio consente di vedere frammenti del suo futuro attraverso il manga disegnato sul bastone.","Previsione e lettura dei movimenti.","Richiede contatto e condizioni di attivazione; la visione è progressiva.","Spoiler manga"],
+["Tecnica di Yuki — Massa Stellare","Yuki Tsukumo","Aggiunge massa virtuale a Yuki e a Garuda, aumentando la forza dei loro attacchi.","Combattimento ravvicinato e impiego di Garuda.","La massa virtuale ha condizioni e limiti; non è massa fisica illimitata.","Spoiler manga"]
+];
+const moreDomains = [
+["Gioco della Morte Improvvisa","Kinji Hakari","Dominio a tema pachinko con regole e sequenze di gioco che possono concedere un jackpot.","Il jackpot attiva un periodo di energia maledetta automatica e rigenerazione tramite tecnica inversa.","Spoiler manga"],
+["Autentico Amore Reciproco","Yuta Okkotsu","Dominio con katana che contengono tecniche copiate; Yuta può selezionare una tecnica come effetto garantito.","Tecnica selezionata e arsenale di katana.","Spoiler manga"],
+["Dominio di Yorozu","Yorozu","Dominio associato alla tecnica della Costruzione e alle sue applicazioni avanzate.","Le informazioni sull'effetto garantito vanno trattate con cautela e non completate per supposizione.","Spoiler manga"]
+];
+people.push(...morePeople);
+techniques.push(...moreTechniques);
+domains.push(...moreDomains);
+const spoilerMeta = new Map();
+for(const row of [...morePeople,...moreTechniques,...moreDomains]) spoilerMeta.set(row[0],row[row.length-1]);
+for(const name of ["Yuki Tsukumo","Kinji Hakari","Hiromi Higuruma","Hajime Kashimo","Fumihiko Takaba","Hana Kurusu / Angel","Takako Uro","Ryu Ishigori","Reggie Star","Charles Bernard","Dhruv Lakdawalla","Kurourushi","Tengen","Yorozu"]) spoilerMeta.set(name,"Spoiler manga");
+for(const name of ["Autentico Amore Reciproco","Sentenza Mortale","Idle Death Gamble","Self-Embodiment of Perfection","Horizon of the Captivating Skandha"]) spoilerMeta.set(name,"Spoiler manga");
+for(const name of ["Tecnica di Takaba","Tecnica di Angel","Tecnica di Kirara","Tecnica di Uro","Tecnica di Kashimo","Tecnica di Higuruma"]) spoilerMeta.set(name,"Spoiler manga");
+
+let spoilerMode=localStorage.getItem("cursedWikiSpoilers")||"anime";
+function spoilerAllowed(name){
+ const tag=spoilerMeta.get(name);
+ if(!tag)return true;
+ if(spoilerMode==="all")return true;
+ if(spoilerMode==="manga")return true;
+ return tag==="Anime" || tag==="Anime e manga" || tag==="Spoiler anime";
+}
+const previousRenderList=renderList;
+renderList=function(k){
+ const arr=data[k]||[];
+ const visible=arr.map((x,i)=>({x,i})).filter(o=>spoilerAllowed(o.x[0])&&(!query||o.x.join(" ").toLowerCase().includes(query.toLowerCase())));
+ const desc={personaggi:"Archivio dei personaggi: studenti, docenti, stregoni, reincarnati e spiriti. Le schede distinguono fatti espliciti e informazioni non chiarite.",tecniche:"Catalogo delle tecniche e delle applicazioni. Le abilità di utilizzatori diversi restano separate.",domini:"Domini conosciuti, con effetto garantito indicato soltanto quando è documentato.",maledizioni:"Spiriti maledetti, incarnazioni e fenomeni collegati.",clan:"Famiglie principali, membri e tecniche ereditarie. I rapporti non confermati non vengono inventati.",armi:"Strumenti maledetti e oggetti noti, con proprietà e condizioni d'uso.",concetti:"Glossario dei principi dell'energia maledetta, delle barriere e delle tecniche avanzate."}[k]||"";
+ content.innerHTML=pageHead(k,desc)+'<div class="filters"><span class="filter">Voci visibili: '+visible.length+'</span><span class="filter">Spoiler: '+(spoilerMode==="anime"?"Solo anime":spoilerMode==="manga"?"Anime e manga":"Tutti")+'</span></div><div class="grid">'+(visible.map(o=>card(o.x,k,o.i)).join("")||'<div class="empty">Nessuna voce visibile con questo livello spoiler o con questa ricerca.</div>')+'</div>';
+};
+const previousSearch=renderSearch;
+renderSearch=function(){
+ const q=query.toLowerCase();
+ const groups=Object.entries(data).map(([k,arr])=>({k,items:arr.map((x,i)=>({x,i})).filter(o=>spoilerAllowed(o.x[0])&&o.x.join(" ").toLowerCase().includes(q))})).filter(g=>g.items.length);
+ content.innerHTML=pageHead("personaggi","Risultati filtrati in base al livello spoiler selezionato: "+query)+groups.map(g=>'<div class="sectionhead"><div><h2>'+esc(titles[g.k]||g.k)+'</h2><p>'+g.items.length+' voci</p></div></div><div class="grid">'+g.items.map(o=>card(o.x,g.k,o.i)).join("")+'</div>').join("")||'<div class="empty">Nessun risultato visibile. Controlla il livello spoiler o prova un altro termine.</div>';
+};
+const previousDetail=detail;
+detail=function(k,i){
+ const item=data[k]&&data[k][i];if(!item)return;
+ if(!spoilerAllowed(item[0])){content.innerHTML='<div class="empty">Questa scheda contiene spoiler non consentiti dalla modalità selezionata.</div>';return;}
+ const labels={personaggi:["Ruolo e classificazione","Descrizione e origini","Personalità e storia","Affiliazione e legami","Capacità e tecniche","Approfondimenti","Livello spoiler"],tecniche:["Utilizzatore / categoria","Funzionamento","Applicazioni","Limiti e condizioni","Livello spoiler"],domini:["Utilizzatore","Aspetto e funzionamento","Effetto garantito / note","Livello spoiler"],maledizioni:["Classificazione","Origine / comportamento","Capacità e tecniche"],clan:["Descrizione","Membri e legami","Tecniche e tratti"],armi:["Categoria e descrizione","Proprietà e funzionamento"],concetti:["Definizione","Spiegazione"]};
+ const vals=item.slice(1),names=labels[k]||[];
+ content.innerHTML='<div class="detail"><button class="btn back" data-page="'+k+'">← Torna a '+esc(titles[k]||k)+'</button><div class="eyebrow">DOSSIER · '+esc(titles[k]||k)+'</div><h1>'+esc(item[0])+'</h1><p class="lead">'+esc(vals[1]||vals[0]||"Voce enciclopedica.")+'</p><div class="detailgrid">'+vals.map((v,j)=>'<div class="info"><b>'+esc(names[j]||"Informazione documentata")+'</b><span>'+esc(v)+'</span></div>').join("")+'</div><div class="article"><h2>Attendibilità e note</h2><p>Le informazioni sono riassunti originali. Se un dettaglio non è spiegato chiaramente nell’opera, viene indicato come non confermato invece di completarlo con ipotesi.</p></div></div>';
+ window.scrollTo({top:0,behavior:"smooth"});
+};
+titles.impostazioni="Impostazioni spoiler";
+const spoilerButton=document.createElement("button");
+spoilerButton.className="navbtn";spoilerButton.dataset.page="impostazioni";spoilerButton.innerHTML='<span class="ico">⚙</span>Impostazioni spoiler';
+document.getElementById("sidebar").appendChild(spoilerButton);
+function renderSpoilerSettings(){
+ content.innerHTML=pageHead("impostazioni","Scegli quali rivelazioni mostrare. La preferenza viene conservata su questo dispositivo.")+
+ '<div class="article"><h2>Livello spoiler</h2><p>La modalità Solo anime nasconde le voci contrassegnate come spoiler del manga.</p><div class="filters"><button class="btn '+(spoilerMode==="anime"?"primary":"")+'" data-spoiler="anime">Solo anime</button><button class="btn '+(spoilerMode==="manga"?"primary":"")+'" data-spoiler="manga">Anime e manga</button><button class="btn '+(spoilerMode==="all"?"primary":"")+'" data-spoiler="all">Tutti gli spoiler</button></div><p class="notice">La preferenza è salvata localmente nel browser. Non viene creato un account e non vengono inviati dati personali.</p></div><div class="article"><h2>Metodo editoriale</h2><ul><li>Fatti espliciti separati da interpretazioni.</li><li>Nessuna genealogia inventata.</li><li>Effetti garantiti dei domini indicati solo quando noti.</li><li>Immagini ufficiali non copiate senza autorizzazione.</li></ul></div>';
+}
+const oldPageRender=render;
+render=function(){
+ if(page==="impostazioni"){document.querySelectorAll(".navbtn").forEach(b=>b.classList.toggle("active",b.dataset.page===page));renderSpoilerSettings();window.scrollTo({top:0,behavior:"smooth"});return;}
+ oldPageRender();
+};
+document.addEventListener("click",e=>{
+ const s=e.target.closest("[data-spoiler]");
+ if(s){spoilerMode=s.dataset.spoiler;localStorage.setItem("cursedWikiSpoilers",spoilerMode);renderSpoilerSettings();return;}
+});
+renderHome();
+</script>
+
+
+<!-- Modulo catalogo incorporato: versione HTML autonoma -->
+<script>
+/* The Cursed Era — modulo enciclopedico aggiuntivo.
+   Caricato dopo index.html: estende gli archivi esistenti senza introdurre gameplay.
+   Le descrizioni sono sintesi originali; i dettagli incerti sono dichiarati come tali. */
+(() => {
+  const extraTechniques = [
+    ["Tecnica della Massa Stellare — Garuda","Yuki Tsukumo","Applicazione della tecnica di Yuki che consente di trattare Garuda come una massa virtuale aggiuntiva e usarlo come supporto offensivo.","Garuda può essere impiegato come shikigami e come strumento di combattimento potenziato dalla massa virtuale.","Non attribuire alla tecnica un aumento illimitato della massa fisica; le condizioni sono quelle mostrate nel manga.","Spoiler manga"],
+    ["Tecnica della Costruzione — Yorozu","Yorozu","Tecnica che converte energia maledetta in materia, con un'efficienza che dipende dalla complessità e dal costo di costruzione.","Creazione di oggetti e armature; applicazione avanzata nella Sfera Perfetta.","La costruzione di materia è estremamente dispendiosa; non confondere la versione di Yorozu con quella di Mai.","Spoiler manga"],
+    ["Sistema Antigravità","Kaori Itadori / Kenjaku","Tecnica legata alla manipolazione della gravità, utilizzabile anche in forma inversa con effetti differenti.","Può alterare la gravità in un'area circostante; l'applicazione inversa produce un effetto gravitazionale opposto.","Le condizioni esatte e le differenze tra tecnica originale e inversione vanno riferite al contesto del manga.","Spoiler manga"],
+    ["Tecnica delle Seance","Ogami","Tecnica che usa un rituale di evocazione per richiamare informazioni o caratteristiche di un defunto attraverso un medium.","Permette di riprodurre caratteristiche corporee o abilità del soggetto evocato, secondo le condizioni rituali.","Non equivale a una resurrezione completa; il risultato dipende dal rituale e dal materiale disponibile.","Anime"],
+    ["Tecnica del Miracolo","Haruta Shigemo","Tecnica che accumula piccoli miracoli e li consuma in situazioni di pericolo, alterando l'esito di eventi altrimenti fatali.","Sopravvivenza a situazioni improbabili e protezione contingente.","Non è controllo volontario e illimitato della probabilità; opera attraverso miracoli accumulati.","Anime"],
+    ["Tecnica del Nuovo Stile Ombra — Dominio Semplice","Kasumi Miwa, Kusakabe e altri utilizzatori","Tecnica di barriera che crea un'area protettiva attorno all'utilizzatore e contrasta l'effetto garantito di un dominio avversario.","Difesa anti-dominio; può essere combinata con tecniche di spada o altre applicazioni.","Non annulla automaticamente ogni tecnica né rende invulnerabili; la barriera può essere sopraffatta o aggirata.","Anime e manga"],
+    ["Tecnica della Risonanza","Nobara Kugisaki","Applicazione della tecnica della bambola di paglia: trasmette danni attraverso un collegamento tra un frammento del bersaglio e il rituale.","Attacco a distanza attraverso un legame simbolico e materiale.","L'efficacia dipende dalla disponibilità di un collegamento valido e dalle caratteristiche del bersaglio.","Anime"],
+    ["Hairpin","Nobara Kugisaki","Applicazione della tecnica della bambola di paglia che fa detonare l'energia maledetta caricata nei chiodi piantati.","Esplosione localizzata e attacco a sorpresa.","Dipende dai chiodi preparati e dalla quantità di energia immessa.","Anime"],
+    ["Piercing Blood","Noritoshi Kamo e Choso","Applicazione avanzata della Manipolazione del Sangue: il sangue viene compresso e lanciato come un proiettile ad alta velocità.","Attacco lineare a lunga distanza e penetrazione.","Richiede preparazione, controllo e disponibilità di sangue; gli utilizzatori hanno fisiologie e condizioni differenti.","Anime e manga"],
+    ["Flowing Red Scale","Noritoshi Kamo e Choso","Tecnica di rinforzo che accelera la circolazione e migliora temporaneamente le prestazioni fisiche tramite la Manipolazione del Sangue.","Potenziamento di velocità, forza e percezione in combattimento.","Il corpo e la gestione del sangue impongono limiti; le applicazioni variano tra gli utilizzatori.","Anime e manga"],
+    ["Boogie Woogie — applicazione evoluta","Aoi Todo","Tecnica di scambio di posizione che Todo può attivare con un battito di mani o con condizioni sostitutive sviluppate in seguito.","Disorientamento, riposizionamento e coordinazione con alleati o oggetti dotati di energia maledetta.","La tecnica non è teletrasporto libero: richiede bersagli validi e condizioni di attivazione.","Spoiler manga"],
+    ["Tecnica di Hakari — Private Pure Love Train","Kinji Hakari","Tecnica innata che usa elementi narrativi e probabilistici ispirati a una serie romantica immaginaria, integrati nel suo dominio.","Costituisce la base delle regole del dominio e delle sequenze che portano al jackpot.","Le regole specifiche del gioco vanno consultate nella scheda del dominio; non attribuire effetti separati non mostrati.","Spoiler manga"]
+  ];
+
+  const extraCurses = [
+    ["Kurourushi — sciame","Spirito maledetto di grado speciale","Spirito associato alla paura e alla proliferazione degli insetti; la sua presenza nel Gioco di Eliminazione è documentata nel manga.","Corpo simile a uno scarafaggio e capacità di generare o controllare sciami.","Riproduzione e attacchi biologici; la vulnerabilità dipende dalle condizioni dello scontro.","Spoiler manga"],
+    ["Naoya Zen’in (spirito maledetto)","Spirito vendicativo","Dopo la morte, Naoya ritorna come spirito maledetto vendicativo. La sua forma e le sue capacità non vanno confuse con quelle possedute da vivo.","Manifestazione maledetta legata al rancore e alla sua tecnica precedente.","Tecnica della Proiezione in forma evoluta; dettagli e dominio sono manga-only.","Spoiler manga"],
+    ["Gusci maledetti / feti maledetti","Categoria di oggetti maledetti","Oggetti maledetti che possono contenere o dare origine a incarnazioni, secondo casi e rituali differenti.","Non hanno un unico aspetto o potere: ogni oggetto va catalogato singolarmente.","Non confondere i Dipinti della Morte con ogni altra forma di feto o oggetto maledetto.","Anime e manga"],
+    ["Spirito maledetto del ponte Yasohachi","Spirito maledetto","Entità collegata a un luogo e a una serie di morti; la sua manifestazione è legata a una maledizione locale.","Aspetto e manifestazione sono associati al ponte e al fenomeno che vi si verifica.","Le informazioni sono circoscritte all'arco narrativo in cui compare.","Anime"],
+    ["Kuchisake-onna","Spirito maledetto evocato","Spirito evocato da Toji attraverso un oggetto maledetto, ispirato alla figura folklorica della donna dalla bocca tagliata.","Manifestazione con regole di interrogazione e barriera proprie.","Non è un alleato permanente né una maledizione autonoma sotto il controllo di Toji in ogni circostanza.","Anime"]
+  ];
+
+  const extraWeapons = [
+    ["Playful Cloud — Nube Giocosa","Strumento maledetto speciale","Toji Fushiguro; successivamente impugnato da altri stregoni","Arma a tre sezioni senza tecnica intrinseca nota; il danno dipende dalla forza fisica dell'utilizzatore.","Particolarmente efficace nelle mani di combattenti con capacità fisiche eccezionali.","La sua efficacia non deriva da un effetto garantito automatico."],
+    ["Inverted Spear of Heaven — Lancia Invertita del Cielo","Strumento maledetto speciale","Toji Fushiguro","Strumento con effetto di annullamento delle tecniche maledette al contatto, secondo le condizioni mostrate.","Può interrompere tecniche attive e contrastare difese basate su tecniche maledette.","Non è una cancellazione globale e permanente di ogni fenomeno soprannaturale."],
+    ["Split Soul Katana — Katana dell'Anima Divisa","Strumento maledetto speciale","Toji Fushiguro; successivamente Maki Zen’in","Arma che colpisce direttamente l'anima e può ignorare la durezza fisica del bersaglio se l'utilizzatore è in grado di percepirne l'anima.","Danni che superano la normale resistenza del corpo.","La piena efficacia richiede le condizioni percettive mostrate nell'opera."],
+    ["Black Rope — Corda Nera","Strumento maledetto","Miguel","Corda che disturba e interrompe gli effetti delle tecniche maledette al contatto.","Interferenza con tecniche avversarie.","La corda si consuma con l'utilizzo; non è una risorsa illimitata."],
+    ["Chain of a Thousand Miles — Catena delle Mille Miglia","Strumento maledetto","Toji Fushiguro","Catena la cui lunghezza può estendersi a condizione che un'estremità non venga vista dall'avversario.","Estensione e attacchi a distanza.","La condizione di occultamento di un'estremità è essenziale."],
+    ["Executioner's Sword — Spada del Boia","Strumento generato da una tecnica","Hiromi Higuruma","Spada associata alla sentenza capitale del dominio di Higuruma.","Può uccidere il bersaglio condannato secondo le regole della tecnica.","Non è un'arma ordinaria disponibile indipendentemente dal dominio e dalla sentenza."]
+  ];
+
+  const chronology = [
+    ["Era Heian","Epoca storica del jujutsu","Periodo ricordato come apice dell'arte del jujutsu. Sukuna e numerosi stregoni leggendari sono associati a quest'era.","Contesto storico dell'opera; molte biografie sono incomplete o filtrate dai racconti dei personaggi.","Spoiler manga"],
+    ["Passato di Gojo e Geto","Arco del passato","Gojo e Geto sono studenti a Tokyo e ricevono l'incarico di proteggere Riko Amanai, recipiente del Plasma Stellare.","Gli eventi cambiano profondamente il rapporto tra i due e il loro modo di vedere il mondo.","Anime"],
+    ["Jujutsu Kaisen 0","Evento precedente alla storia principale","Yuta Okkotsu entra nella scuola di Tokyo e affronta la maledizione legata a Rika Orimoto.","Introduce personaggi e conflitti fondamentali per la serie principale.","Anime"],
+    ["Inizio della storia di Yuji","Incidente del dito maledetto","Yuji Itadori ingerisce un dito di Sukuna e diventa il suo ricettacolo.","L'evento avvia la trama principale e il conflitto con le autorità del jujutsu.","Anime"],
+    ["Evento di Kyoto","Scambio tra le scuole","Gli studenti di Tokyo e Kyoto partecipano a un evento congiunto che viene interrotto da una minaccia esterna.","Sviluppa i rapporti tra studenti e introduce tecniche e antagonisti importanti.","Anime"],
+    ["Incidente di Shibuya","Arco di Shibuya","Un piano su larga scala mette in crisi la società degli stregoni e coinvolge numerosi combattenti e civili.","Evento di svolta; contiene rivelazioni e conseguenze importanti.","Anime"],
+    ["Gioco di Eliminazione","Arco del Culling Game","Un sistema di colonie e regole vincolanti coinvolge stregoni risvegliati, reincarnati e partecipanti moderni.","La cronologia e i dettagli di ogni colonia sono manga-only.","Spoiler manga"],
+    ["Confronto conclusivo","Arco finale del manga","Gli eventi finali coinvolgono gli stregoni rimasti e il destino del mondo del jujutsu.","La sequenza completa e gli esiti sono riservati alla modalità Tutti gli spoiler.","Spoiler manga"]
+  ];
+
+  const extraCharacters = [
+    ["Kirara Hoshi","Stregone · terzo anno","Studente del terzo anno di Tokyo e collaboratore di Kinji Hakari nella gestione dei combattimenti clandestini.","È la persona più vicina a Hakari e lo accompagna nelle sue attività.","Liceo tecnico di Tokyo","Tecnica Love Rendezvous, basata sulla costellazione della Croce del Sud.","Spoiler manga"],
+    ["Naoya Zen’in","Stregone · grado speciale 1","Figlio di Naobito Zen’in e membro influente del clan. La sua ambizione è legata alla successione del capo clan.","Arrogante e legato alla gerarchia tradizionale del clan.","Clan Zen’in","Tecnica della Proiezione; non confondere la sua classificazione con il grado speciale.","Spoiler manga"],
+    ["Ogi Zen’in","Stregone · membro del clan","Padre di Maki e Mai e fratello minore di Naobito, ventiseiesimo capo del clan Zen’in.","La sua condotta è segnata dal risentimento verso le figlie e dalle gerarchie familiari.","Clan Zen’in","Le fonti ufficiali non gli attribuiscono qui una tecnica specifica da descrivere come confermata.","Spoiler manga"],
+    ["Jinichi Zen’in","Stregone · membro del clan","Membro del clan Zen’in e fratello di Toji Fushiguro.","Le informazioni biografiche disponibili sono limitate; non completare i rapporti familiari oltre quanto confermato.","Clan Zen’in","Capacità di combattimento; tecnica innata non specificata in questa scheda.","Spoiler manga"],
+    ["Rin Amai","Stregone risvegliato","Partecipante moderno al Gioco di Eliminazione e conoscente di Yuji proveniente dalla stessa città.","Inizialmente coinvolto come subordinato di giocatori più aggressivi.","Gioco di Eliminazione","Non attribuire una tecnica innata non documentata.","Spoiler manga"],
+    ["Remi","Stregone risvegliato","Partecipante moderno al Gioco di Eliminazione che incontra Megumi nella colonia di Tokyo.","Le sue alleanze cambiano in funzione della sopravvivenza nella colonia.","Gioco di Eliminazione","Nessuna tecnica specifica viene attribuita in questa scheda senza una conferma chiara.","Spoiler manga"],
+    ["Iori Hazenoki","Stregone reincarnato","Stregone di un'epoca passata reincarnato nel Gioco di Eliminazione.","Combatte al fianco di Reggie e usa la propria tecnica in modo spregiudicato.","Gioco di Eliminazione","La sua tecnica trasforma parti del corpo in ordigni esplosivi.","Spoiler manga"],
+    ["Chizuru Hari","Partecipante al Gioco di Eliminazione","Giocatore coinvolto negli eventi della colonia di Tokyo e associato al gruppo di Reggie.","Le informazioni personali sono limitate rispetto ad altri partecipanti.","Gioco di Eliminazione","Non attribuire una tecnica specifica non confermata.","Spoiler manga"],
+    ["Kogane","Shikigami del Gioco di Eliminazione","Shikigami assegnato ai partecipanti e usato come interfaccia per comunicare regole, punti e aggiornamenti del gioco.","Non è un normale stregone né uno spirito maledetto ostile.","Sistema del Gioco di Eliminazione","Funzione di interfaccia e comunicazione; non confonderlo con una tecnica innata autonoma.","Spoiler manga"]
+  ];
+
+  const extraDomains = [
+    ["Womb Profusion","Kenjaku","Dominio aperto mostrato durante il confronto con Yuki Tsukumo. La sua manifestazione richiama una struttura organica e rituale.","L'effetto garantito è legato alla tecnica dell'utilizzatore; la descrizione non attribuisce proprietà ulteriori non esplicitate.","Spoiler manga"],
+    ["Threefold Affliction","Yorozu","Espansione del dominio associata alla tecnica della Costruzione e alla Sfera Perfetta.","La relazione tra il dominio e la Sfera Perfetta è mostrata nel manga; evitare di aggiungere regole non confermate.","Spoiler manga"]
+  ];
+
+  const extraConcepts = [
+    ["Output di energia maledetta","Quantità di energia che uno stregone riesce a rilasciare in un singolo impiego. Non coincide necessariamente con la riserva totale.","Output elevato e riserva elevata sono caratteristiche distinte; gli esempi vanno attribuiti al singolo utilizzatore."],
+    ["Efficienza energetica","Capacità di controllare e impiegare l'energia maledetta riducendo gli sprechi.","La precisione del controllo può essere importante quanto la quantità disponibile."],
+    ["Rinforzo del corpo","Impiego dell'energia maledetta per aumentare temporaneamente resistenza e potenza fisica.","Non equivale a una guarigione e non elimina i limiti fisiologici."],
+    ["Emissione di energia","Proiezione dell'energia maledetta all'esterno del corpo o attraverso attacchi e tecniche.","Le modalità dipendono dalla tecnica e dall'abilità individuale."],
+    ["Energia positiva","Energia prodotta attraverso la tecnica maledetta inversa, distinta dall'energia maledetta ordinaria.","La produzione è complessa; non tutti gli stregoni possono generarla o usarla per curare altri."]
+  ];
+
+  people.push(...extraCharacters);
+  domains.push(...extraDomains);
+  concepts.push(...extraConcepts);
+  techniques.push(...extraTechniques);
+  curses.push(...extraCurses);
+  weapons.push(...extraWeapons);
+  data.cronologia = chronology;
+  titles.cronologia = "Cronologia";
+  for (const row of [...extraCharacters,...extraTechniques,...extraDomains,...extraCurses,...chronology]) {
+    const tag = row[row.length-1];
+    if (typeof spoilerMeta !== "undefined") spoilerMeta.set(row[0],tag);
+  }
+  for (const row of extraWeapons) {
+    // Le schede degli strumenti non contengono spoiler oltre il livello manga.
+    if (typeof spoilerMeta !== "undefined") spoilerMeta.set(row[0],"Anime e manga");
+  }
+
+  const sidebar = document.getElementById("sidebar");
+  if (sidebar && !sidebar.querySelector('[data-page="cronologia"]')) {
+    const label = document.createElement("div");
+    label.className = "navlabel";
+    label.textContent = "APPROFONDIMENTI";
+    sidebar.appendChild(label);
+    const btn = document.createElement("button");
+    btn.className = "navbtn";
+    btn.dataset.page = "cronologia";
+    btn.innerHTML = '<span class="ico">◷</span>Cronologia';
+    sidebar.appendChild(btn);
+  }
+
+  const oldRender = render;
+  render = function() {
+    document.querySelectorAll(".navbtn").forEach(b => b.classList.toggle("active", b.dataset.page === page));
+    if (page === "cronologia") {
+      const rows = (data.cronologia || []).map((x,i) => ({x,i})).filter(o => spoilerAllowed(o.x[0]));
+      content.innerHTML = pageHead("cronologia","Linea temporale sintetica degli archi e delle epoche. Le voci manga-only restano nascoste nella modalità Solo anime.") +
+        '<div class="article"><h2>Come leggere la cronologia</h2><p>Le date assolute non sono sempre specificate nell’opera. La sequenza qui sotto privilegia l’ordine narrativo e segnala le epoche senza inventare anni o date.</p></div>' +
+        '<div class="grid">' + rows.map(o => card(o.x,"cronologia",o.i)).join("") + '</div>';
+    } else {
+      oldRender();
+    }
+    window.scrollTo({top:0,behavior:"smooth"});
+  };
+
+  const oldDetail = detail;
+  detail = function(k,i) {
+    const item = data[k] && data[k][i];
+    if (!item) return;
+    if (!spoilerAllowed(item[0])) {
+      content.innerHTML = '<div class="empty">Questa scheda è nascosta perché supera il livello spoiler selezionato.</div>';
+      return;
+    }
+    if (k === "cronologia") {
+      content.innerHTML = '<div class="detail"><button class="btn back" data-page="cronologia">← Torna alla cronologia</button><div class="eyebrow">LINEA TEMPORALE</div><h1>'+esc(item[0])+'</h1><p class="lead">'+esc(item[2])+'</p><div class="detailgrid"><div class="info"><b>Periodo / arco</b><span>'+esc(item[1])+'</span></div><div class="info"><b>Contesto e rilevanza</b><span>'+esc(item[3])+'</span></div><div class="info"><b>Livello spoiler</b><span>'+esc(item[4])+'</span></div></div></div>';
+      return;
+    }
+    oldDetail(k,i);
+  };
+
+
+  // Filtri tematici per il catalogo tecniche: raggruppamenti di consultazione,
+  // non nuove classificazioni canoniche dell'opera.
+  let techniqueGroup = "Tutte";
+  const techniqueGroups = ["Tutte","Innate ed ereditarie","Manipolazione e controllo","Evocazione e shikigami","Barriere e anti-dominio","Supporto e applicazioni avanzate"];
+  function inTechniqueGroup(item, group) {
+    if (group === "Tutte") return true;
+    const t = item.join(" ").toLowerCase();
+    if (group === "Innate ed ereditarie") return /innat|ereditar|clan gojo|clan zen|clan kamo|famiglia inumaki/.test(t);
+    if (group === "Manipolazione e controllo") return /manipolaz|controll|sangue|corvi|marionett|costruzione|massa stellare|cielo|ghiaccio|gravità/.test(t);
+    if (group === "Evocazione e shikigami") return /shikigami|evocaz|dieci ombre|seance|spiriti maledetti/.test(t);
+    if (group === "Barriere e anti-dominio") return /barriera|dominio semplice|anti-dominio|amplificazione del dominio|estinzione/.test(t);
+    if (group === "Supporto e applicazioni avanzate") return /supporto|inversa|miracolo|risonanza|hairpin|boogie woogie|black flash/.test(t);
+    return true;
+  }
+  const baseRenderList = renderList;
+  renderList = function(k) {
+    if (k !== "tecniche") { baseRenderList(k); return; }
+    const arr = data.tecniche || [];
+    const visible = arr.map((x,i)=>({x,i}))
+      .filter(o => spoilerAllowed(o.x[0]) && inTechniqueGroup(o.x,techniqueGroup))
+      .filter(o => !query || o.x.join(" ").toLowerCase().includes(query.toLowerCase()));
+    const filters = techniqueGroups.map(g => '<button class="filter '+(g===techniqueGroup?'active':'')+'" data-tech-filter="'+esc(g)+'">'+esc(g)+'</button>').join("");
+    content.innerHTML = pageHead("tecniche","Catalogo organizzato per famiglie di consultazione. Le etichette sono orientative: una tecnica può rientrare in più categorie e non sostituiscono le classificazioni esplicite dell'opera.") +
+      '<div class="filters">'+filters+'</div><div class="filters"><span class="filter">Voci visibili: '+visible.length+'</span><span class="filter">Spoiler: '+(spoilerMode==="anime"?"Solo anime":spoilerMode==="manga"?"Anime e manga":"Tutti gli spoiler")+'</span></div>' +
+      '<div class="grid">'+(visible.map(o=>card(o.x,"tecniche",o.i)).join("")||'<div class="empty">Nessuna tecnica corrisponde al filtro selezionato.</div>')+'</div>';
+  };
+  document.addEventListener("click", e => {
+    const filter = e.target.closest("[data-tech-filter]");
+    if (!filter) return;
+    techniqueGroup = filter.dataset.techFilter;
+    renderList("tecniche");
+  });
+
+
+  // Illustrazioni vettoriali originali e dossier editoriali: nessun fotogramma o ritratto ufficiale copiato.
+  const characterDossiers = {
+    "Yuji Itadori": {
+      appearance:"Ragazzo atletico, con capelli rosa chiaro e uniforme scolastica scura. La sua postura e il suo stile di combattimento riflettono una formazione prevalentemente fisica.",
+      personality:"Empatico, diretto e ostinatamente disposto a proteggere gli altri. Il suo senso di responsabilità è spesso in conflitto con la brutalità del mondo degli stregoni.",
+      history:"La vicenda comincia quando ingerisce un dito maledetto per salvare i compagni. Diventa il ricettacolo di Sukuna e viene inserito nel mondo del jujutsu sotto la supervisione di Gojo.",
+      affiliation:"Liceo tecnico di Tokyo, primo anno. Compagni di squadra: Megumi Fushiguro e Nobara Kugisaki.",
+      techniques:"Rinforzo con energia maledetta, Divergent Fist e Black Flash. Le applicazioni successive sono da consultare nella modalità manga.",
+      strengths:"Capacità fisiche innate, grande resistenza, adattabilità e notevole capacità di apprendere durante gli scontri.",
+      limits:"All'inizio della storia non possiede una tecnica innata propria; deve imparare a controllare l'energia maledetta e affronta il rischio legato alla presenza di Sukuna.",
+      relations:"Legami centrali con Megumi, Nobara, Gojo e Nanami. Altri legami familiari sono approfonditi solo nelle schede con spoiler manga.",
+      events:"L'incidente del dito maledetto, l'addestramento con Gojo, l'evento di scambio tra le scuole e l'incidente di Shibuya."
+    },
+    "Megumi Fushiguro": {
+      appearance:"Studente dai capelli neri, corti e appuntiti, con uniforme scura. Combatte spesso mantenendo distanza e usando gesti manuali per evocare gli shikigami.",
+      personality:"Riservato, razionale e severo con sé stesso. È disposto a correre rischi estremi per proteggere le persone che ritiene meritevoli.",
+      history:"Viene cresciuto lontano dalle gerarchie del clan Zen’in e seguito da Satoru Gojo. La sua eredità è legata alla Tecnica delle Dieci Ombre.",
+      affiliation:"Liceo tecnico di Tokyo, primo anno; legame genealogico con il clan Zen’in.",
+      techniques:"Tecnica delle Dieci Ombre: evoca shikigami attraverso le ombre. Tra le manifestazioni note figurano i cani divini, Nue, Rospo, Grande Serpente, Max Elephant e Mahoraga.",
+      strengths:"Versatilità tattica, capacità di usare l'ambiente e gli shikigami in combinazione, buona lettura del combattimento.",
+      limits:"Le evocazioni richiedono energia e condizioni specifiche; la perdita di uno shikigami può modificare il repertorio disponibile. Il dominio iniziale è incompleto.",
+      relations:"Compagno di Yuji e Nobara; allievo di Gojo. Il suo rapporto con il clan Zen’in è un elemento importante della sua storia.",
+      events:"Primo incontro con Yuji, evento di scambio, indagini sulle maledizioni e sviluppo del Giardino delle Ombre Chimere."
+    },
+    "Nobara Kugisaki": {
+      appearance:"Studentessa con capelli castano-aranciati, uniforme scolastica e strumenti da combattimento costituiti da martello, chiodi e bambola di paglia.",
+      personality:"Fiera, schietta e indipendente. Tiene alla propria identità e rifiuta di rinunciare ai propri valori per compiacere gli altri.",
+      history:"Lascia il proprio paese per frequentare il liceo tecnico di Tokyo. Il suo passato e il rapporto con Saori e Fumi spiegano parte delle sue motivazioni.",
+      affiliation:"Liceo tecnico di Tokyo, primo anno.",
+      techniques:"Tecnica della bambola di paglia, Risonanza e Hairpin. Può usare un collegamento tra una parte del bersaglio e il rituale per colpire a distanza.",
+      strengths:"Creatività, precisione, capacità di sfruttare collegamenti indiretti e determinazione sotto pressione.",
+      limits:"L'efficacia dipende dalla disponibilità di un collegamento valido e dalla possibilità di preparare o colpire con i chiodi.",
+      relations:"Compagna di Yuji e Megumi; legame significativo con Saori e Fumi.",
+      events:"Ingresso nella scuola di Tokyo, missioni iniziali con Yuji e Megumi e scontro con le maledizioni durante gli eventi di Shibuya."
+    },
+    "Satoru Gojo": {
+      appearance:"Uomo molto alto, capelli bianchi e occhi azzurri particolarmente distintivi. Indossa spesso una benda o una copertura sugli occhi.",
+      personality:"Provocatorio, ironico e sicuro di sé. Dietro il comportamento leggero ha una visione critica del sistema gerarchico degli stregoni.",
+      history:"Membro del clan Gojo e portatore dei Sei Occhi e della tecnica dell'Illimitato. Il passato con Suguru Geto e Riko Amanai segna profondamente la sua visione del mondo.",
+      affiliation:"Liceo tecnico di Tokyo, docente; clan Gojo.",
+      techniques:"Illimitato: Infinito, Tecnica Maledetta Lapse: Blu, Tecnica Maledetta Reversal: Rosso e Hollow Purple. Dominio: Vuoto Incommensurabile.",
+      strengths:"Controllo eccezionale dell'energia maledetta, percezione dei Sei Occhi e combinazione di difesa, mobilità e potenza offensiva.",
+      limits:"Le tecniche più complesse richiedono controllo e condizioni precise. L'Infinito non va descritto come immunità assoluta a qualsiasi fenomeno.",
+      relations:"Legami fondamentali con Suguru Geto, Shoko Ieiri, i suoi studenti e il clan Gojo.",
+      events:"Arco del passato di Gojo, Jujutsu Kaisen 0, formazione degli studenti e incidente di Shibuya."
+    },
+    "Ryomen Sukuna": {
+      appearance:"Nella manifestazione attraverso un ricettacolo presenta segni e tatuaggi scuri sul volto e sul corpo. La sua forma originaria è descritta nel manga e contiene spoiler.",
+      personality:"Crudele, arrogante e dominato dal proprio piacere e dalla propria volontà. Non mostra rispetto per le convenzioni morali umane.",
+      history:"Antico stregone dell'era Heian, ricordato come Re delle Maledizioni. Dopo la morte, le sue dita diventano oggetti maledetti di livello speciale.",
+      affiliation:"Stregone dell'era Heian; legato ai ricettacoli attraverso le dita maledette.",
+      techniques:"Tecniche di taglio comunemente identificate come Dismantle e Cleave; capacità legate al fuoco; Dominio: Santuario Malevolo. Alcune applicazioni sono manga-only.",
+      strengths:"Riserva e output di energia maledetta eccezionali, esperienza di combattimento, precisione e conoscenza avanzata del jujutsu.",
+      limits:"Le condizioni del ricettacolo e i vincoli imposti dalle circostanze narrative incidono sulle sue possibilità; evitare di attribuirgli onnipotenza.",
+      relations:"Rapporto centrale con Yuji Itadori come ricettacolo; interazioni decisive con Megumi e gli stregoni contemporanei.",
+      events:"Dita maledette, incarnazione attraverso Yuji, eventi di Shibuya e arco conclusivo del manga.",
+      spoiler:"Spoiler manga"
+    },
+    "Yuta Okkotsu": {
+      appearance:"Giovane dai capelli neri, corporatura esile e uniforme scura. Combatte spesso con una katana e con la manifestazione di Rika.",
+      personality:"Gentile e inizialmente insicuro, ma capace di grande determinazione quando deve proteggere qualcuno.",
+      history:"Protagonista di Jujutsu Kaisen 0. La maledizione legata a Rika Orimoto lo conduce alla scuola di Tokyo, dove impara a gestire la propria energia.",
+      affiliation:"Liceo tecnico di Tokyo, secondo anno; stregone di grado speciale.",
+      techniques:"Manifestazione di Rika e capacità di copia in condizioni specifiche. Il repertorio e i limiti della copia sono approfonditi nel manga.",
+      strengths:"Enorme quantità di energia maledetta, versatilità, capacità di supporto e combattimento ravvicinato.",
+      limits:"La copia non va intesa come accesso senza condizioni a qualsiasi tecnica; il suo funzionamento dipende da requisiti e limiti mostrati nell'opera.",
+      relations:"Legame centrale con Rika Orimoto; rapporto di fiducia con Maki, Toge, Panda e gli altri studenti.",
+      events:"Jujutsu Kaisen 0, addestramento all'estero e partecipazione agli eventi successivi della storia.",
+      spoiler:"Anime e manga"
+    },
+    "Maki Zen’in": {
+      appearance:"Studentessa con occhiali e capelli scuri, addestrata nell'uso di armi. L'aspetto cambia nel corso della storia, soprattutto negli archi manga.",
+      personality:"Determinata, competitiva e indipendente. Rifiuta la discriminazione subita nel clan e vuole dimostrare il proprio valore.",
+      history:"Nasce nel clan Zen’in con una quantità di energia maledetta estremamente ridotta. La Restrizione Celeste è centrale nella sua evoluzione.",
+      affiliation:"Liceo tecnico di Tokyo, secondo anno; clan Zen’in.",
+      techniques:"Non possiede una tecnica innata conosciuta. Compensa con capacità fisiche, addestramento e strumenti maledetti.",
+      strengths:"Abilità marziali, percezione e uso degli strumenti; la Restrizione Celeste comporta capacità fisiche fuori dal comune.",
+      limits:"Le sue condizioni iniziali la escludono da molte pratiche convenzionali del jujutsu e la costringono a dipendere da preparazione e attrezzatura.",
+      relations:"Sorella gemella di Mai; rapporti importanti con gli studenti di Tokyo e con il clan Zen’in.",
+      events:"Evento di scambio, missioni con gli studenti e conflitti interni al clan Zen’in.",
+      spoiler:"Anime e manga"
+    },
+    "Kento Nanami": {
+      appearance:"Uomo adulto con capelli biondi pettinati all'indietro, occhiali e abito da lavoro. Usa una lama avvolta in un tessuto.",
+      personality:"Pragmatico, disciplinato e poco incline alle formalità. Considera il lavoro da stregone un mestiere pericoloso e protegge i più giovani.",
+      history:"Dopo aver lasciato il mondo del jujutsu prova a vivere da impiegato, ma torna a fare lo stregone perché trova significato nell'aiutare gli altri.",
+      affiliation:"Stregone di primo grado; collaboratore del liceo tecnico di Tokyo.",
+      techniques:"Tecnica del Rapporto 7:3: individua un punto debole imponendo una proporzione sette a tre sul bersaglio.",
+      strengths:"Esperienza, disciplina, lettura dei punti deboli e grande affidabilità in missione.",
+      limits:"La tecnica richiede di individuare e raggiungere il punto di rapporto; non è una garanzia di vittoria contro ogni avversario.",
+      relations:"Mentore di Yuji; rapporto professionale con Gojo e gli altri stregoni di Tokyo.",
+      events:"Missioni con Yuji, indagine sui dipinti della morte e incidente di Shibuya."
+    },
+    "Choso": {
+      appearance:"Uomo dai capelli scuri raccolti, con segni distintivi sul volto e abiti tradizionali. La sua fisionomia riflette la natura ibrida della sua origine.",
+      personality:"Serio e concentrato, ma profondamente protettivo nei confronti dei fratelli.",
+      history:"È uno dei Dipinti della Morte, incarnazioni nate dall'unione di elementi umani e maledetti. La sua percezione dei legami familiari guida le sue decisioni.",
+      affiliation:"Dipinti della Morte; successivamente alleato di Yuji.",
+      techniques:"Manipolazione del Sangue, con applicazioni come Piercing Blood e Flowing Red Scale.",
+      strengths:"Controllo del sangue, attacchi a distanza, potenziamento fisico e particolare fisiologia da incarnazione.",
+      limits:"Le applicazioni dipendono dal controllo e dalla disponibilità di sangue; i costi e le condizioni variano in base alla tecnica.",
+      relations:"Fratello di Eso e Kechizu; il rapporto con Yuji assume un significato decisivo nel manga.",
+      events:"Arco dei Dipinti della Morte e Gioco di Eliminazione.",
+      spoiler:"Spoiler manga"
+    },
+    "Toji Fushiguro": {
+      appearance:"Uomo adulto molto muscoloso, capelli neri e abbigliamento semplice. Porta con sé un arsenale di strumenti maledetti.",
+      personality:"Freddo, pragmatico e abile nel valutare i punti deboli degli avversari.",
+      history:"Nato nel clan Zen’in, possiede una Restrizione Celeste che elimina la sua energia maledetta in cambio di capacità fisiche eccezionali.",
+      affiliation:"Origine nel clan Zen’in; mercenario e assassino di stregoni.",
+      techniques:"Non possiede una tecnica maledetta innata nota. Si affida a sensi, preparazione e strumenti come la Lancia Invertita del Cielo e la Nube Giocosa.",
+      strengths:"Velocità, forza, furtività e capacità di pianificare contro avversari dotati di tecniche.",
+      limits:"La sua strategia dipende da informazioni, equipaggiamento e preparazione; non dispone delle normali risorse energetiche degli stregoni.",
+      relations:"Padre di Megumi Fushiguro; legami complessi con il clan Zen’in.",
+      events:"Arco del passato di Gojo e successivi eventi legati alla sua evocazione."
+    }
+  };
+
+  function cursedArt(name, kind) {
+    let h = 0;
+    for (let i=0;i<name.length;i++) h = (h*31 + name.charCodeAt(i)) >>> 0;
+    const hue = 258 + (h % 48);
+    const hue2 = 330 + (h % 22);
+    const glyph = name.trim().split(/\s+/).map(w=>w[0]).slice(0,2).join("").toUpperCase();
+    const id = "g" + h.toString(16);
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" role="img" aria-label="Illustrazione simbolica originale per '+esc(name)+'"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="1" y2="1"><stop stop-color="hsl('+hue+',75%,25%)"/><stop offset="1" stop-color="hsl('+hue2+',78%,15%)"/></linearGradient><radialGradient id="a'+id+'"><stop stop-color="#f3d9ff" stop-opacity=".85"/><stop offset=".25" stop-color="#b879ff" stop-opacity=".4"/><stop offset="1" stop-color="#8e5cff" stop-opacity="0"/></radialGradient></defs><rect width="360" height="420" rx="28" fill="#0b0913"/><rect x="10" y="10" width="340" height="400" rx="22" fill="url(#'+id+')" stroke="#c7a2ff" stroke-opacity=".5"/><circle cx="180" cy="170" r="150" fill="url(#a'+id+')"/><path d="M32 330 Q80 270 120 305 L155 245 L205 245 L240 305 Q290 270 328 330 L328 390 L32 390Z" fill="#090812" stroke="#e5c7ff" stroke-opacity=".6" stroke-width="3"/><path d="M116 170 Q105 95 180 85 Q255 95 244 170 L232 235 Q180 280 128 235Z" fill="#100d1c" stroke="#e2c6ff" stroke-width="4"/><path d="M118 160 Q145 100 180 125 Q220 95 242 160" fill="none" stroke="#bfa0ff" stroke-width="13" stroke-linecap="round"/><path d="M142 184 L164 184 M196 184 L218 184" stroke="#f2dfff" stroke-width="5" stroke-linecap="round"/><path d="M165 222 Q180 232 195 222" fill="none" stroke="#d7aaff" stroke-width="4" stroke-linecap="round"/><path d="M28 70 L80 70 L80 28 M332 350 L280 350 L280 392" fill="none" stroke="#ff6d9b" stroke-width="2" opacity=".8"/><circle cx="180" cy="310" r="28" fill="#a96cff" opacity=".15"/><text x="180" y="320" text-anchor="middle" fill="#f7eaff" font-size="27" font-family="system-ui" font-weight="800" letter-spacing="2">'+esc(glyph)+'</text><text x="180" y="375" text-anchor="middle" fill="#eadbff" opacity=".78" font-size="10" font-family="system-ui" letter-spacing="3">CURSED ARCHIVE</text></svg>';
+    return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+  }
+
+  function artPanel(name, kind, small) {
+    return '<div class="art-panel '+(small?'art-small':'')+'"><img loading="lazy" decoding="async" src="'+cursedArt(name,kind)+'" alt="Illustrazione simbolica originale dedicata a '+esc(name)+'"><span>ILLUSTRAZIONE ORIGINALE · NON UFFICIALE</span></div>';
+  }
+
+  card = function(item,type,i) {
+    const name=item[0], sub=item[1]||"Voce enciclopedica", desc=item[2]||"";
+    return '<article class="card cursed-card"><div class="card-art">'+artPanel(name,type,true)+'</div><div class="card-copy"><div class="cardtop"><div><h3>'+esc(name)+'</h3><small>'+esc(sub)+'</small></div></div><p>'+esc(desc)+'</p><div class="tagrow"><span class="tag">'+esc(titles[type]||type)+'</span></div><button class="openlink" data-detail="'+esc(type)+'" data-index="'+i+'">Apri dossier completo <span aria-hidden="true">↗</span></button></div></article>';
+  };
+
+  detail = function(k,i) {
+    const item=data[k]&&data[k][i];
+    if(!item) return;
+    if(!spoilerAllowed(item[0])) {
+      content.innerHTML='<div class="empty">Questa scheda contiene spoiler non consentiti dalla modalità selezionata.</div>';
+      return;
+    }
+    const names={
+      personaggi:["Ruolo e classificazione","Descrizione generale","Storia e caratterizzazione","Affiliazione e origine","Tecniche e capacità"],
+      tecniche:["Utilizzatore / categoria","Funzionamento","Applicazioni e varianti","Limiti e condizioni"],
+      domini:["Utilizzatore","Struttura e funzionamento","Effetto garantito / caratteristiche","Note e condizioni"],
+      maledizioni:["Classificazione","Origine tematica","Abilità note"],
+      clan:["Descrizione","Membri e legami","Tecniche e tratti"],
+      armi:["Descrizione","Proprietà e impiego"],
+      concetti:["Definizione","Spiegazione"]
+    };
+    const vals=item.slice(1);
+    const dossier=characterDossiers[item[0]];
+    const extras=dossier ? [
+      ["Aspetto",dossier.appearance],["Personalità",dossier.personality],["Storia e origini",dossier.history],
+      ["Affiliazione",dossier.affiliation],["Tecniche e capacità",dossier.techniques],
+      ["Punti di forza",dossier.strengths],["Limiti e debolezze",dossier.limits],
+      ["Relazioni",dossier.relations],["Avvenimenti importanti",dossier.events]
+    ] : [];
+    const core=vals.map((v,j)=>'<div class="info"><b>'+esc((names[k]||[])[j]||"Informazione documentata")+'</b><span>'+esc(v)+'</span></div>').join("");
+    const extra=extras.map(pair=>'<div class="info dossier-info"><b>'+esc(pair[0])+'</b><span>'+esc(pair[1])+'</span></div>').join("");
+    const spoiler=dossier&&dossier.spoiler ? dossier.spoiler : (spoilerMeta.get(item[0])||"Nessuna etichetta spoiler specifica");
+    content.innerHTML='<section class="detail dossier"><button class="btn back" data-page="'+esc(k)+'">← Torna a '+esc(titles[k]||k)+'</button><div class="detail-hero">'+artPanel(item[0],k,false)+'<div class="detail-intro"><div class="eyebrow">DOSSIER ENCICLOPEDICO · '+esc(titles[k]||k)+'</div><h1>'+esc(item[0])+'</h1><p class="lead">'+esc(vals[1]||vals[0]||"Voce dell’archivio.")+'</p><div class="tagrow"><span class="tag">'+esc(vals[0]||"Archivio")+'</span><span class="tag">'+esc(spoiler)+'</span></div></div></div><div class="sectionhead"><div><h2>Profilo e informazioni</h2><p>Informazioni riportate nell’opera e riassunte in forma originale.</p></div></div><div class="detailgrid">'+core+extra+'</div><div class="article"><h2>Nota di accuratezza</h2><p>Le informazioni non chiarite esplicitamente dall’opera non vengono completate con supposizioni. Le schede non ancora approfondite mostrano soltanto i dati disponibili: non sono presentate come dossier completi.</p><p class="art-note">Le immagini sono illustrazioni vettoriali simboliche originali create per questa wiki; non sono ritratti ufficiali né immagini tratte dall’anime o dal manga.</p></div></section>';
+    window.scrollTo({top:0,behavior:"smooth"});
+  };
+
+  const visualStyle=document.createElement("style");
+  visualStyle.textContent = [
+    ".cursed-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;padding:12px;min-height:180px}",
+    ".card-art{min-width:0}.art-panel{position:relative;overflow:hidden;border:1px solid #8e5cff55;border-radius:18px;background:#100c19;box-shadow:0 0 24px #8e5cff18}",
+    ".art-panel img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:6/7}",
+    ".art-panel>span{position:absolute;left:6px;right:6px;bottom:6px;text-align:center;font-size:7px;letter-spacing:.11em;color:#e8d8ff;background:#090710c9;border:1px solid #9c76d955;border-radius:5px;padding:4px 2px}",
+    ".art-small{height:150px}.card-copy{min-width:0}.card-copy .cardtop{margin:4px 0 8px}.card-copy p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}",
+    ".detail-hero{display:grid;grid-template-columns:minmax(180px,280px) minmax(0,1fr);gap:26px;align-items:center;margin:14px 0 30px}",
+    ".detail-hero .art-panel{max-width:280px;width:100%;box-shadow:0 0 35px #8e5cff25}.detail-hero .art-panel img{aspect-ratio:6/7}",
+    ".detail-intro h1{font-size:clamp(34px,5vw,54px);line-height:1.04;margin:12px 0}.detail-intro .lead{max-width:720px}",
+    ".dossier .detailgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.dossier-info{background:linear-gradient(145deg,#191323,#111019);border-color:#5b426f}",
+    ".art-note{font-size:11px;color:#a89bb8!important}",
+    ".main{animation:pageArrive .28s ease both}@keyframes pageArrive{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}",
+    ".sidebar.show{animation:sidebarArrive .2s ease both}@keyframes sidebarArrive{from{transform:translateX(-12px);opacity:.5}to{transform:translateX(0);opacity:1}}",
+    "@media(max-width:950px){.cursed-card{grid-template-columns:96px minmax(0,1fr)}.art-small{height:136px}}",
+    "@media(max-width:680px){.cursed-card{grid-template-columns:104px minmax(0,1fr);gap:12px}.art-small{height:144px}.detail-hero{grid-template-columns:1fr;gap:16px}.detail-hero .art-panel{max-width:100%;max-height:360px}.detail-hero .art-panel img{max-height:360px;object-position:center 35%}.dossier .detailgrid{grid-template-columns:1fr}.detail-intro h1{font-size:36px}}",
+    "@media(max-width:390px){.cursed-card{grid-template-columns:86px minmax(0,1fr);padding:9px;gap:9px}.art-small{height:126px}.card-copy p{font-size:12px}}"
+  ].join("");
+  document.head.appendChild(visualStyle);
+
+  const mobileMenu=document.getElementById("menuToggle");
+  if(mobileMenu) {
+    mobileMenu.setAttribute("aria-expanded","false");
+    mobileMenu.addEventListener("click",()=>mobileMenu.setAttribute("aria-expanded",document.getElementById("sidebar").classList.contains("show")?"true":"false"));
+  }
+  document.addEventListener("keydown",e=>{
+    if(e.key==="Escape") {
+      const nav=document.getElementById("sidebar");
+      if(nav) nav.classList.remove("show");
+      if(mobileMenu) mobileMenu.setAttribute("aria-expanded","false");
+    }
+  });
+  document.addEventListener("click",e=>{
+    const nav=document.getElementById("sidebar");
+    if(window.innerWidth<=680 && nav && nav.classList.contains("show") && !e.target.closest("#sidebar") && !e.target.closest("#menuToggle")) {
+      nav.classList.remove("show");
+      if(mobileMenu) mobileMenu.setAttribute("aria-expanded","false");
+    }
+  });
+
+  // Aggiorna i contatori della home e rende evidente che si tratta di una wiki, non di un gioco.
+  const homeNote = document.createElement("div");
+  homeNote.className = "notice";
+  homeNote.textContent = "Archivio enciclopedico fan-made: non è un gioco e non contiene combattimenti, missioni giocabili o progressione da avatar. Le voci vengono ampliate per moduli e non sono dichiarate complete finché non sono verificate.";
+  const main = document.getElementById("content");
+  homeNote.id = "wikiScopeNote";
+  if (page === "home") render();
+  const refreshedMain = document.getElementById("content");
+  if (refreshedMain && !document.getElementById("wikiScopeNote")) refreshedMain.appendChild(homeNote);
+})();
+
+</script>
+
+</body></html>
