@@ -45,6 +45,34 @@
     ["Confronto conclusivo","Arco finale del manga","Gli eventi finali coinvolgono gli stregoni rimasti e il destino del mondo del jujutsu.","La sequenza completa e gli esiti sono riservati alla modalità Tutti gli spoiler.","Spoiler manga"]
   ];
 
+  const extraCharacters = [
+    ["Kirara Hoshi","Stregone · terzo anno","Studente del terzo anno di Tokyo e collaboratore di Kinji Hakari nella gestione dei combattimenti clandestini.","È la persona più vicina a Hakari e lo accompagna nelle sue attività.","Liceo tecnico di Tokyo","Tecnica Love Rendezvous, basata sulla costellazione della Croce del Sud.","Spoiler manga"],
+    ["Naoya Zen’in","Stregone · grado speciale 1","Figlio di Naobito Zen’in e membro influente del clan. La sua ambizione è legata alla successione del capo clan.","Arrogante e legato alla gerarchia tradizionale del clan.","Clan Zen’in","Tecnica della Proiezione; non confondere la sua classificazione con il grado speciale.","Spoiler manga"],
+    ["Ogi Zen’in","Stregone · membro del clan","Padre di Maki e Mai e fratello minore di Naobito, ventiseiesimo capo del clan Zen’in.","La sua condotta è segnata dal risentimento verso le figlie e dalle gerarchie familiari.","Clan Zen’in","Le fonti ufficiali non gli attribuiscono qui una tecnica specifica da descrivere come confermata.","Spoiler manga"],
+    ["Jinichi Zen’in","Stregone · membro del clan","Membro del clan Zen’in e fratello di Toji Fushiguro.","Le informazioni biografiche disponibili sono limitate; non completare i rapporti familiari oltre quanto confermato.","Clan Zen’in","Capacità di combattimento; tecnica innata non specificata in questa scheda.","Spoiler manga"],
+    ["Rin Amai","Stregone risvegliato","Partecipante moderno al Gioco di Eliminazione e conoscente di Yuji proveniente dalla stessa città.","Inizialmente coinvolto come subordinato di giocatori più aggressivi.","Gioco di Eliminazione","Non attribuire una tecnica innata non documentata.","Spoiler manga"],
+    ["Remi","Stregone risvegliato","Partecipante moderno al Gioco di Eliminazione che incontra Megumi nella colonia di Tokyo.","Le sue alleanze cambiano in funzione della sopravvivenza nella colonia.","Gioco di Eliminazione","Nessuna tecnica specifica viene attribuita in questa scheda senza una conferma chiara.","Spoiler manga"],
+    ["Iori Hazenoki","Stregone reincarnato","Stregone di un'epoca passata reincarnato nel Gioco di Eliminazione.","Combatte al fianco di Reggie e usa la propria tecnica in modo spregiudicato.","Gioco di Eliminazione","La sua tecnica trasforma parti del corpo in ordigni esplosivi.","Spoiler manga"],
+    ["Chizuru Hari","Partecipante al Gioco di Eliminazione","Giocatore coinvolto negli eventi della colonia di Tokyo e associato al gruppo di Reggie.","Le informazioni personali sono limitate rispetto ad altri partecipanti.","Gioco di Eliminazione","Non attribuire una tecnica specifica non confermata.","Spoiler manga"],
+    ["Kogane","Shikigami del Gioco di Eliminazione","Shikigami assegnato ai partecipanti e usato come interfaccia per comunicare regole, punti e aggiornamenti del gioco.","Non è un normale stregone né uno spirito maledetto ostile.","Sistema del Gioco di Eliminazione","Funzione di interfaccia e comunicazione; non confonderlo con una tecnica innata autonoma.","Spoiler manga"]
+  ];
+
+  const extraDomains = [
+    ["Womb Profusion","Kenjaku","Dominio aperto mostrato durante il confronto con Yuki Tsukumo. La sua manifestazione richiama una struttura organica e rituale.","L'effetto garantito è legato alla tecnica dell'utilizzatore; la descrizione non attribuisce proprietà ulteriori non esplicitate.","Spoiler manga"],
+    ["Threefold Affliction","Yorozu","Espansione del dominio associata alla tecnica della Costruzione e alla Sfera Perfetta.","La relazione tra il dominio e la Sfera Perfetta è mostrata nel manga; evitare di aggiungere regole non confermate.","Spoiler manga"]
+  ];
+
+  const extraConcepts = [
+    ["Output di energia maledetta","Quantità di energia che uno stregone riesce a rilasciare in un singolo impiego. Non coincide necessariamente con la riserva totale.","Output elevato e riserva elevata sono caratteristiche distinte; gli esempi vanno attribuiti al singolo utilizzatore."],
+    ["Efficienza energetica","Capacità di controllare e impiegare l'energia maledetta riducendo gli sprechi.","La precisione del controllo può essere importante quanto la quantità disponibile."],
+    ["Rinforzo del corpo","Impiego dell'energia maledetta per aumentare temporaneamente resistenza e potenza fisica.","Non equivale a una guarigione e non elimina i limiti fisiologici."],
+    ["Emissione di energia","Proiezione dell'energia maledetta all'esterno del corpo o attraverso attacchi e tecniche.","Le modalità dipendono dalla tecnica e dall'abilità individuale."],
+    ["Energia positiva","Energia prodotta attraverso la tecnica maledetta inversa, distinta dall'energia maledetta ordinaria.","La produzione è complessa; non tutti gli stregoni possono generarla o usarla per curare altri."]
+  ];
+
+  people.push(...extraCharacters);
+  domains.push(...extraDomains);
+  concepts.push(...extraConcepts);
   techniques.push(...extraTechniques);
   curses.push(...extraCurses);
   weapons.push(...extraWeapons);
@@ -106,9 +134,8 @@
   homeNote.className = "notice";
   homeNote.textContent = "Archivio enciclopedico fan-made: non è un gioco e non contiene combattimenti, missioni giocabili o progressione da avatar. Le voci vengono ampliate per moduli e non sono dichiarate complete finché non sono verificate.";
   const main = document.getElementById("content");
-  if (main && !document.getElementById("wikiScopeNote")) {
-    homeNote.id = "wikiScopeNote";
-    main.appendChild(homeNote);
-  }
+  homeNote.id = "wikiScopeNote";
   if (page === "home") render();
+  const refreshedMain = document.getElementById("content");
+  if (refreshedMain && !document.getElementById("wikiScopeNote")) refreshedMain.appendChild(homeNote);
 })();
