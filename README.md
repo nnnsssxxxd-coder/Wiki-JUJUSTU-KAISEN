@@ -15,6 +15,7 @@ Enciclopedia fan-made in italiano dedicata all'universo di **Jujutsu Kaisen**.
 - Ricerca trasversale nell'archivio.
 - Preferenza spoiler: Solo anime, Anime e manga, Tutti gli spoiler.
 - Cronologia degli archi e delle epoche, con ordine narrativo e senza date non confermate.
+- Filtri tematici per le tecniche: innate/ereditarie, manipolazione/controllo, evocazione, barriere/anti-dominio e supporto.
 - Modulo dati aggiuntivo in `data/extended-catalog.js`, separato dall'interfaccia e caricato dopo l'archivio principale.
 
 ## Avvio locale
@@ -43,7 +44,7 @@ Le immagini trovate tramite motori di ricerca non sono automaticamente libere da
 - Nessun framework o servizio remoto richiesto per la consultazione locale.
 
 ## Stato del progetto
-La Wiki è in sviluppo progressivo. La revisione attuale amplia il catalogo con nuove tecniche, maledizioni, strumenti e una cronologia consultabile; mantiene il controllo degli spoiler e separa i nuovi contenuti in un modulo dati dedicato. Il numero di voci presenti non rappresenta ancora la totalità di personaggi, tecniche, domini e strumenti canonici. Le voci devono essere revisionate e ampliate prima di definirsi complete.
+La Wiki è in sviluppo progressivo. La revisione attuale amplia il catalogo con ulteriori personaggi presenti nell'indice ufficiale dell'anime, nuove tecniche, maledizioni, strumenti, domini e concetti sull'energia maledetta; aggiunge una cronologia consultabile e filtri tematici per le tecniche; mantiene il controllo degli spoiler e separa i nuovi contenuti in un modulo dati dedicato. Il numero di voci presenti non rappresenta ancora la totalità di personaggi, tecniche, domini e strumenti canonici. Le voci devono essere revisionate e ampliate prima di definirsi complete.
 
 ## Disclaimer
 Progetto fan-made non ufficiale, senza affiliazione con Gege Akutami, Shueisha, MAPPA o altri titolari dei diritti. Jujutsu Kaisen e i relativi personaggi e marchi appartengono ai rispettivi proprietari.
